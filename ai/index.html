@@ -4,7 +4,7 @@
 .hero{position:relative;height:min(78vw,400px);background:radial-gradient(ellipse at 50% 35%,#4a74c9 0%,#2c4f9e 45%,#1b2f66 100%);overflow:hidden}
 .chips{position:absolute;top:12px;left:12px;right:12px;display:flex;gap:8px;z-index:3;align-items:center}
 .chip{background:rgba(255,255,255,.16);color:#fff;border-radius:999px;padding:6px 12px;font-weight:700;font-size:15px}.chips .sp{flex:1}.chip.pro{background:rgba(20,30,70,.55)}
-#face{position:absolute;left:50%;bottom:0;transform:translateX(-50%);height:96%;width:auto;max-width:92%;animation:idle 4s ease-in-out infinite;transform-origin:50% 100%;filter:drop-shadow(0 0 0 transparent);transition:filter .2s}
+#face{position:absolute;left:50%;bottom:0;transform:translateX(-50%);height:96%;width:auto;max-width:100%;object-fit:contain;animation:idle 4s ease-in-out infinite;transform-origin:50% 100%;filter:drop-shadow(0 0 0 transparent);transition:filter .2s}
 #face.talk{animation:talk .45s ease-in-out infinite;filter:drop-shadow(0 0 22px rgba(200,240,58,.75))}
 #face.listen{filter:drop-shadow(0 0 22px rgba(120,200,255,.9));animation:idle 1.6s ease-in-out infinite}
 @keyframes idle{0%,100%{transform:translateX(-50%) scale(1)}50%{transform:translateX(-50%) scale(1.02)}}
@@ -22,18 +22,19 @@ details{margin:10px 0;font-size:14px}select,input[type=range]{width:100%;font:in
 @media(prefers-reduced-motion:reduce){#face{animation:none!important}}
 </style></head><body>
 <div class="hero"><div class="chips"><span class="chip">🇺🇸 EN</span><span class="sp"></span><span class="chip">🔥 <span id="stk">0</span></span><span class="chip">⭐ <span id="pts">0</span></span></div>
-<img id="face" src="adam-hero.webp?v=7" alt="Adam" width="600" height="667"><div id="st">Adam is ready</div>
+<img id="face" src="adam-hero.webp?v=8" alt="Adam" width="600" height="667"><div id="st">Adam is ready</div>
 <button id="mic" type="button"><span>🎤</span><span> Talk</span></button></div>
 <main>
-<div id="intro"><h1>Talk with Adam (AI)</h1><p class="n">Tap Talk and speak English. Adam answers like a tutor, corrects your mistakes and asks a question. It is an AI, so it can be wrong. Free test: it runs on Puter, with your own free Puter account and allowance.</p>
+<div id="intro"><label style="font-size:14px">Choose your tutor <select id="tsel"><option value="adam">Adam (cartoon)</option><option value="james">James</option><option value="emma">Emma</option></select></label><h1 id="ttl">Talk with Adam (AI)</h1><p class="n">Tap Talk and speak English. Adam answers like a tutor, corrects your mistakes and asks a question. It is an AI, so it can be wrong. Free test: it runs on Puter, with your own free Puter account and allowance.</p>
 <button class="pri" id="in">Sign in with Puter to start</button></div>
 <div id="chat" hidden><div id="log"></div><textarea id="t" rows="2" placeholder="Or write in English..."></textarea><button class="pri" id="s">Send</button><label style="font-size:14px"><input type="checkbox" id="sp" checked> Adam speaks the answers</label><p class="n" id="vn"></p>
-<details><summary>Voice settings</summary><label>Voice type<select id="vt"><option value="openai">Natural voice (OpenAI Ash, best)</option><option value="polly">Natural voice (Amazon Matthew)</option><option value="phone">Phone voice (free, robotic)</option></select></label><label>Voice (phone only)<select id="vs"></select></label><label>Speed <span id="sv"></span><input type="range" id="sr" min="0.6" max="1.3" step="0.05" value="0.95"></label><button id="tv" class="pri" type="button">Test this voice</button></details></div>
-<p id="vl"></p><p id="err"></p><p class="n" style="text-align:center;font-size:12px">Page version 7</p>
+<details><summary>Voice settings</summary><label>Choose your tutor<select id="tsel2" onchange="document.getElementById('tsel').value=this.value;document.getElementById('tsel').onchange.call(document.getElementById('tsel'))"><option value="adam">Adam (cartoon)</option><option value="james">James</option><option value="emma">Emma</option></select></label><label>Voice type<select id="vt"><option value="openai">Natural voice (OpenAI Ash, best)</option><option value="polly">Natural voice (Amazon Matthew)</option><option value="phone">Phone voice (free, robotic)</option></select></label><label>Voice (phone only)<select id="vs"></select></label><label>Speed <span id="sv"></span><input type="range" id="sr" min="0.6" max="1.3" step="0.05" value="0.95"></label><button id="tv" class="pri" type="button">Test this voice</button></details></div>
+<p id="vl"></p><p id="err"></p><p class="n" style="text-align:center;font-size:12px">Page version 8</p>
 </main>
 <script src="https://js.puter.com/v2/"></script>
 <script>
-var SYS="You are Adam, a friendly English tutor for an Arabic and French speaking learner at beginner to intermediate level. Keep every reply under 60 words with simple words. Reply in English. If the learner makes a mistake, give the corrected sentence first, then one short reason. Then ask one short follow-up question.";
+var TUT={adam:{n:"Adam",img:"adam-hero.webp?v=8",o:"ash",p:"Matthew",i:"Speak as a warm, friendly American man teaching English. Natural pace, clear and relaxed, with a smile in the voice."},james:{n:"James",img:"james.webp?v=8",o:"ash",p:"Matthew",i:"Speak as a warm, friendly American man teaching English. Natural pace, clear and relaxed, with a smile in the voice."},emma:{n:"Emma",img:"emma.webp?v=8",o:"nova",p:"Joanna",i:"Speak as a warm, friendly American woman teaching English. Natural pace, clear and relaxed, with a smile in the voice."}};var TK=localStorage.getItem("adamTutor");if(!TUT[TK])TK="adam";var TN=TUT[TK].n;function sys(){return SYSX.replace("TUTOR",TN)}
+var SYSX="You are TUTOR, a friendly English tutor for an Arabic and French speaking learner at beginner to intermediate level. Keep every reply under 60 words with simple words. Reply in English. If the learner makes a mistake, give the corrected sentence first, then one short reason. Then ask one short follow-up question.";
 var msgs=[],$=function(i){return document.getElementById(i)};
 var SR=window.SpeechRecognition||window.webkitSpeechRecognition,TTS='speechSynthesis' in window,rec=null;
 var VOICES=[],face=$('face'),st=$('st');
@@ -42,34 +43,38 @@ function loadVoices(){if(!TTS)return;VOICES=speechSynthesis.getVoices().filter(f
 if(TTS){loadVoices();speechSynthesis.onvoiceschanged=loadVoices}
 $('sr').value=localStorage.getItem('adamRate')||0.95;$('sv').textContent=$('sr').value+'x';
 $('sr').oninput=function(){$('sv').textContent=this.value+'x';localStorage.setItem('adamRate',this.value)};
-$('vs').onchange=function(){localStorage.setItem('adamVoice',this.value);say('Hello, I am Adam. How is my voice?',true)};
-$('tv').onclick=function(){say('Hello, I am Adam. Nice to meet you. Let us practise English together.',true)};
-function setTalk(on){face.className=on?'talk':'';st.textContent=on?'Adam is speaking...':'Adam is ready'}
+$('vs').onchange=function(){localStorage.setItem('adamVoice',this.value);say('Hello, I am '+TN+'. How is my voice?',true)};
+$('tv').onclick=function(){say('Hello, I am '+TN+'. Nice to meet you. Let us practise English together.',true)};
+function setTalk(on){face.className=on?'talk':'';st.textContent=on?TN+' is speaking...':TN+' is ready'}
 var cur=null,gen=0;
 function stopAll(){gen++;if(cur){try{cur.pause()}catch(e){}cur=null}if(TTS)try{speechSynthesis.cancel()}catch(e){}}
-$('vt').value=localStorage.getItem('adamVT')||'openai';$('vt').onchange=function(){localStorage.setItem('adamVT',this.value);say('Hello, I am Adam. How is my voice?',true)};
-async function natural(t,kind,my){var o=kind==='openai'?{provider:'openai',model:'gpt-4o-mini-tts',voice:'ash',instructions:'Speak as a warm, friendly American man teaching English. Natural pace, clear and relaxed, with a smile in the voice.'}:{provider:'aws-polly',voice:'Matthew',engine:'neural',language:'en-US'};
-var a=await puter.ai.txt2speech(t,o);if(my!==gen)return true;a.playbackRate=parseFloat($('sr').value)||0.95;a.onplay=function(){setTalk(true);$('vl').textContent='Voice played: '+(kind==='openai'?'Ash (OpenAI, natural)':'Matthew (Amazon, natural)')};a.onended=a.onerror=a.onpause=function(){setTalk(false)};cur=a;await a.play();return true}
+$('vt').value=localStorage.getItem('adamVT')||'openai';$('vt').onchange=function(){localStorage.setItem('adamVT',this.value);say('Hello, I am '+TN+'. How is my voice?',true)};
+async function natural(t,kind,my){var o=kind==='openai'?{provider:'openai',model:'gpt-4o-mini-tts',voice:TUT[TK].o,instructions:TUT[TK].i}:{provider:'aws-polly',voice:TUT[TK].p,engine:'neural',language:'en-US'};
+var a=await puter.ai.txt2speech(t,o);if(my!==gen)return true;a.playbackRate=parseFloat($('sr').value)||0.95;a.onplay=function(){setTalk(true);$('vl').textContent='Voice played: '+(kind==='openai'?TUT[TK].o+' (OpenAI, natural)':TUT[TK].p+' (Amazon, natural)')};a.onended=a.onerror=a.onpause=function(){setTalk(false)};cur=a;await a.play();return true}
 function phone(t){$('vl').textContent+=' | Voice played: PHONE voice (robotic)';if(!TTS)return;try{var u=new SpeechSynthesisUtterance(t);u.lang='en-US';u.rate=parseFloat($('sr').value)||0.95;var v=VOICES.filter(function(x){return x.name===$('vs').value})[0];if(v){u.voice=v;u.lang=v.lang}u.onstart=function(){setTalk(true)};u.onend=u.onerror=function(){setTalk(false)};speechSynthesis.speak(u)}catch(e){setTalk(false)}}
 async function say(t,force){if(!force&&!$('sp').checked)return;stopAll();var my=gen,k=$('vt').value;
-if(k==='phone')$('vl').textContent='';else if(!window.puter)$('vl').textContent='Puter not loaded';else if(!puter.auth.isSignedIn())$('vl').textContent='Not signed in to Puter';if(k!=='phone'&&window.puter&&puter.auth.isSignedIn()){$('vl').textContent='';st.textContent='Adam is preparing his voice...';
+if(k==='phone')$('vl').textContent='';else if(!window.puter)$('vl').textContent='Puter not loaded';else if(!puter.auth.isSignedIn())$('vl').textContent='Not signed in to Puter';if(k!=='phone'&&window.puter&&puter.auth.isSignedIn()){$('vl').textContent='';st.textContent=TN+' is preparing his voice...';
 for(var kind of (k==='openai'?['openai','polly']:['polly'])){try{if(await natural(t,kind,my))return}catch(e){if(my!==gen)return;var m=''+((e&&e.error&&e.error.message)||(e&&e.message)||(e&&e.code)||'');try{m=m||JSON.stringify(e)}catch(x){}$('vl').textContent+='Puter voice error ('+kind+'): '+m.slice(0,300)+' | '}}
 st.textContent='Natural voice unavailable (allowance or connection). Using the phone voice.'}
 if(my===gen)phone(t)}
-function add(c,r){var d=document.createElement('div');d.className='m '+(r==='user'?'u':'a');d.textContent=(r==='user'?'You: ':'Adam: ')+c;$('log').appendChild(d);d.scrollIntoView({block:'nearest'})}
+function add(c,r){var d=document.createElement('div');d.className='m '+(r==='user'?'u':'a');d.textContent=(r==='user'?'You: ':TN+': ')+c;$('log').appendChild(d);d.scrollIntoView({block:'nearest'})}
 function txt(r){var c=(r&&r.message&&r.message.content)||(r&&r.text)||r;if(typeof c==='string')return c;if(Array.isArray(c))return c.map(function(x){return x&&x.text||''}).join('');return String(c||'')}
 $('in').onclick=async function(){$('err').textContent='';if(!window.puter){$('err').textContent='Could not load Puter. Check your internet.';return}
-try{if(!puter.auth.isSignedIn())await puter.auth.signIn();$('in').hidden=true;$('chat').hidden=false;$('intro').hidden=true;document.body.classList.add('on');var g='Hi! I am Adam. Let us practise English. What did you do today?';msgs.push({role:'assistant',content:g});add(g,'assistant');say(g);$('vn').textContent=(SR?'Tap the microphone, speak, and it sends by itself. ':'Your browser has no speech recognition: type your message. ')+(TTS?'':'No spoken replies in this browser.')}catch(e){$('err').textContent='Sign-in did not finish. Allow the popup, sign in to Puter, then try again.'}};
-$('mic').onclick=function(){if(!window.puter){$('err').textContent='Could not load Puter. Check your internet.';return}if(!SR&&!$('chat').hidden){$('err').textContent='This browser has no speech recognition. Type your message instead.';return}if($('chat').hidden){$('in').click();return}if(rec){try{rec.stop()}catch(e){}return}stopAll();setTalk(false);rec=new SR();rec.lang='en-US';face.className='listen';st.textContent='Adam is listening...';$('mic').classList.add('rec');rec.interimResults=false;rec.maxAlternatives=1;$('mic').lastChild.textContent=' Stop';
+try{if(!puter.auth.isSignedIn())await puter.auth.signIn();$('in').hidden=true;$('chat').hidden=false;$('intro').hidden=true;document.body.classList.add('on');var g='Hi! I am '+TN+'. Let us practise English. What did you do today?';msgs.push({role:'assistant',content:g});add(g,'assistant');say(g);$('vn').textContent=(SR?'Tap the microphone, speak, and it sends by itself. ':'Your browser has no speech recognition: type your message. ')+(TTS?'':'No spoken replies in this browser.')}catch(e){$('err').textContent='Sign-in did not finish. Allow the popup, sign in to Puter, then try again.'}};
+$('mic').onclick=function(){if(!window.puter){$('err').textContent='Could not load Puter. Check your internet.';return}if(!SR&&!$('chat').hidden){$('err').textContent='This browser has no speech recognition. Type your message instead.';return}if($('chat').hidden){$('in').click();return}if(rec){try{rec.stop()}catch(e){}return}stopAll();setTalk(false);rec=new SR();rec.lang='en-US';face.className='listen';st.textContent=TN+' is listening...';$('mic').classList.add('rec');rec.interimResults=false;rec.maxAlternatives=1;$('mic').lastChild.textContent=' Stop';
 rec.onresult=function(e){$('t').value=e.results[0][0].transcript;$('s').click()};
 rec.onerror=function(e){$('err').textContent=e.error==='not-allowed'||e.error==='service-not-allowed'?'Microphone is blocked. Allow the microphone for this site in Chrome, or type instead.':e.error==='no-speech'?'I heard nothing. Tap and try again.':'Speech recognition failed ('+e.error+'). You can type instead.'};
-rec.onend=function(){rec=null;$('mic').classList.remove('rec');if(face.className==='listen'){face.className='';st.textContent='Adam is ready'};$('mic').lastChild.textContent=' Talk'};rec.start()};
-$('s').onclick=async function(){var t=$('t').value.trim();if(!t)return;$('t').value='';msgs.push({role:'user',content:t});add(t,'user');$('s').disabled=true;st.textContent='Adam is thinking...';$('err').textContent='';
-try{var r=await puter.ai.chat([{role:'system',content:SYS}].concat(msgs.slice(-12)),{model:'gpt-4o-mini'});var a=txt(r).trim();if(!a)throw 0;msgs.push({role:'assistant',content:a});add(a,'assistant');say(a)}catch(e){$('err').textContent='No answer. '+((e&&e.error&&e.error.message)||(e&&e.message)||'Your free Puter allowance may be used up, or the connection dropped.')}$('s').disabled=false};
+rec.onend=function(){rec=null;$('mic').classList.remove('rec');if(face.className==='listen'){face.className='';st.textContent=TN+' is ready'};$('mic').lastChild.textContent=' Talk'};rec.start()};
+$('s').onclick=async function(){var t=$('t').value.trim();if(!t)return;$('t').value='';msgs.push({role:'user',content:t});add(t,'user');$('s').disabled=true;st.textContent=TN+' is thinking...';$('err').textContent='';
+try{var r=await puter.ai.chat([{role:'system',content:sys()}].concat(msgs.slice(-12)),{model:'gpt-4o-mini'});var a=txt(r).trim();if(!a)throw 0;msgs.push({role:'assistant',content:a});add(a,'assistant');say(a)}catch(e){$('err').textContent='No answer. '+((e&&e.error&&e.error.message)||(e&&e.message)||'Your free Puter allowance may be used up, or the connection dropped.')}$('s').disabled=false};
 
 function today(){return new Date().toLocaleDateString('en-CA')}
 function yest(){var d=new Date();d.setDate(d.getDate()-1);return d.toLocaleDateString('en-CA')}
 function chips(){var k=JSON.parse(localStorage.getItem('adamStreak')||'{"c":0,"l":""}');if(k.l!==today()&&k.l!==yest())k.c=0;$('stk').textContent=k.c;$('pts').textContent=localStorage.getItem('adamPts')||0}
 function bump(){var k=JSON.parse(localStorage.getItem('adamStreak')||'{"c":0,"l":""}');if(k.l!==today()){k.c=(k.l===yest()?k.c:0)+1;k.l=today();localStorage.setItem('adamStreak',JSON.stringify(k))}localStorage.setItem('adamPts',(+localStorage.getItem('adamPts')||0)+1);chips()}
 chips();var _s=$('s').onclick;$('s').onclick=function(){if($('t').value.trim())bump();return _s.apply(this,arguments)};
+
+function applyTutor(){TN=TUT[TK].n;face.src=TUT[TK].img;face.alt=TN;$('tsel').value=TK;if($('tsel2'))$('tsel2').value=TK;if(!$('chat').hidden||true)st.textContent=TN+' is ready';var tt=document.getElementById('ttl');if(tt)tt.textContent='Talk with '+TN+' (AI)'}
+$('tsel').onchange=function(){TK=this.value;localStorage.setItem('adamTutor',TK);stopAll();applyTutor();msgs=[];$('log').innerHTML='';if(!$('chat').hidden){var g='Hi! I am '+TN+'. Let us practise English. What did you do today?';msgs.push({role:'assistant',content:g});add(g,'assistant');say(g)}};
+applyTutor();
 </script></body></html>
