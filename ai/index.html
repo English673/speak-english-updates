@@ -19,7 +19,7 @@
 @keyframes cidle{0%,100%{transform:scale(1)}50%{transform:scale(1.02)}}@keyframes ctalk{0%,100%{transform:scale(1.02)}50%{transform:scale(1.07) translateY(-3px)}}
 .ring{position:absolute;left:50%;top:50%;width:140px;height:140px;margin:-70px 0 0 -70px;border-radius:50%;border:3px solid rgba(255,255,255,.7);opacity:0}.calling .ring{animation:ring 1.6s ease-out infinite}.calling .ring:nth-child(2){animation-delay:.5s}.calling .ring:nth-child(3){animation-delay:1s}
 @keyframes ring{0%{transform:scale(.6);opacity:.9}100%{transform:scale(3);opacity:0}}
-#ccap{min-height:54px;max-width:92%;text-align:center;font-size:17px;background:rgba(0,0,20,.5);border-radius:14px;padding:8px 12px;margin:6px 12px}#ccap:empty{visibility:hidden}
+#ccap{min-height:54px;max-width:92%;text-align:center;font-size:17px;background:rgba(0,0,20,.5);border-radius:14px;padding:8px 12px;margin:6px 12px}#ccap:empty{visibility:hidden}#ctr{margin-top:6px;color:#c8f03a;font-size:18px}#cen:empty,#ctr:empty{display:none}#clang{margin:2px 0 0;padding:5px 10px;border-radius:999px;border:0;background:rgba(255,255,255,.18);color:#fff;font:14px system-ui;width:auto}#clang option{color:#12264a}
 .cbtns{display:flex;gap:22px;margin:10px 0 max(26px,env(safe-area-inset-bottom))}.cb{width:62px;height:62px;border-radius:50%;border:0;background:rgba(255,255,255,.18);color:#fff;font-size:24px;padding:0;margin:0;box-shadow:none}.cb.on{background:#fff;color:#12264a}.cb.end{background:#ef4444}
 #st{position:absolute;left:12px;bottom:14px;z-index:3;color:#e6eeff;font-size:14px;background:rgba(10,20,50,.45);padding:4px 10px;border-radius:999px;max-width:48%}
 main{background:#f3f6fb;border-radius:22px 22px 0 0;margin-top:-18px;position:relative;z-index:4;padding:16px}
@@ -35,13 +35,13 @@ details{margin:10px 0;font-size:14px}select,input[type=range]{width:100%;font:in
 <div class="hero"><div class="chips"><span class="chip">🇺🇸 EN</span><span class="sp"></span><span class="chip">🔥 <span id="stk">0</span></span><span class="chip">⭐ <span id="pts">0</span></span></div>
 <img id="face" src="james.webp?v=8" alt="Adam" width="600" height="667"><div id="st">Adam is ready</div>
 <button id="callbtn" type="button">📞 Video call</button><button id="mic" type="button"><span>🎤</span><span> Talk</span></button></div>
-<div id="call"><div class="top"><div id="cname">James</div><div id="cstat">Calling...</div></div><div id="cwrap" class="calling"><div class="ring"></div><div class="ring"></div><div class="ring"></div><img id="cface" src="james.webp?v=8" alt="Tutor" width="600" height="600"></div><div id="ccap"></div><div class="cbtns"><button class="cb" id="cmute" type="button" aria-label="Mute microphone">🎤</button><button class="cb on" id="ccc" type="button" aria-label="Subtitles">CC</button><button class="cb end" id="cend" type="button" aria-label="Hang up">📞</button></div></div>
+<div id="call"><div class="top"><div id="cname">James</div><div id="cstat">Calling...</div></div><div id="cwrap" class="calling"><div class="ring"></div><div class="ring"></div><div class="ring"></div><img id="cface" src="james.webp?v=8" alt="Tutor" width="600" height="600"></div><div id="ccap"><div id="cen"></div><div id="ctr"></div></div><select id="clang" aria-label="Subtitle translation"><option value="darija">Subtitles: Darija</option><option value="ar">Subtitles: Arabic</option><option value="fr">Subtitles: French</option><option value="es">Subtitles: Spanish</option><option value="en">English only</option></select><div class="cbtns"><button class="cb" id="cmute" type="button" aria-label="Mute microphone">🎤</button><button class="cb on" id="ccc" type="button" aria-label="Subtitles">CC</button><button class="cb end" id="cend" type="button" aria-label="Hang up">📞</button></div></div>
 <main>
 <div id="intro"><label style="font-size:14px">Choose your tutor <select id="tsel"><option value="adam">Adam (cartoon)</option><option value="james">James</option><option value="emma">Emma</option></select></label><h1 id="ttl">Talk with Adam (AI)</h1><p class="n">Tap Talk and speak English. Adam answers like a tutor, corrects your mistakes and asks a question. It is an AI, so it can be wrong. Free test: it runs on Puter, with your own free Puter account and allowance.</p>
 <button class="pri" id="in">Sign in with Puter to start</button></div>
 <div id="chat" hidden><div id="log"></div><textarea id="t" rows="2" placeholder="Or write in English..."></textarea><button class="pri" id="s">Send</button><label style="font-size:14px"><input type="checkbox" id="sp" checked> Tutor speaks the answers</label><p class="n" id="vn"></p>
 <details><summary>Voice settings</summary><label>Choose your tutor<select id="tsel2" onchange="document.getElementById('tsel').value=this.value;document.getElementById('tsel').onchange.call(document.getElementById('tsel'))"><option value="adam">Adam (cartoon)</option><option value="james">James</option><option value="emma">Emma</option></select></label><label>Voice type<select id="vt"><option value="openai">Natural voice (OpenAI Ash, best)</option><option value="polly">Natural voice (Amazon Matthew)</option><option value="phone">Phone voice (free, robotic)</option></select></label><label>Voice (phone only)<select id="vs"></select></label><label>Speed <span id="sv"></span><input type="range" id="sr" min="0.6" max="1.3" step="0.05" value="0.95"></label><button id="tv" class="pri" type="button">Test this voice</button></details></div>
-<p id="vl"></p><p id="err"></p><p class="n" style="text-align:center;font-size:12px">Page version 11</p>
+<p id="vl"></p><p id="err"></p><p class="n" style="text-align:center;font-size:12px">Page version 12</p>
 </main>
 <script src="https://js.puter.com/v2/"></script>
 <script>
@@ -92,7 +92,11 @@ function applyTutor(){TN=TUT[TK].n;face.src=TUT[TK].img;face.alt=TN;$('tsel').va
 $('tsel').onchange=function(){TK=this.value;localStorage.setItem('adamTutor',TK);stopAll();applyTutor();msgs=[];$('log').innerHTML='';if(!$('chat').hidden){var g='Hi! I am '+TN+'. Let us practise English. What did you do today?';msgs.push({role:'assistant',content:g});add(g,'assistant');say(g)}};
 
 var callT=0,callSec=0,muted=false,showCap=true,callRec=null,wl=null,ringCtx=null,ringTm=null;
-function cap(who,t){if(inCall){$('ccap').textContent=showCap?(who+': '+t):''}}
+var TRL={darija:['Moroccan Darija (Moroccan Arabic dialect) written in Arabic script','rtl'],ar:['Modern Standard Arabic','rtl'],fr:['French','ltr'],es:['Spanish','ltr']},trCache={},capN=0;
+function cap(who,t){if(!inCall)return;var n=++capN;$('cen').textContent=showCap?(who+': '+t):'';$('ctr').textContent='';if(!showCap||who!==TN)return;var L=$('clang').value;if(!TRL[L])return;var key=L+'|'+t;
+var put=function(x){if(n===capN&&showCap){$('ctr').dir=TRL[L][1];$('ctr').textContent=x}};if(trCache[key]){put(trCache[key]);return}
+$('ctr').dir=TRL[L][1];$('ctr').textContent='...';
+puter.ai.chat([{role:'system',content:'You are a translator. Translate the user text from English into '+TRL[L][0]+'. Output only the translation, no quotes or notes.'},{role:'user',content:t}],{model:'gpt-4o-mini'}).then(function(r){var x=txt(r).trim();if(x){trCache[key]=x;put(x)}else put('')}).catch(function(e){put('(translation failed: '+((e&&e.error&&e.error.message)||(e&&e.message)||'error')+')')})}
 function fmt(n){var m=Math.floor(n/60),x=n%60;return (m<10?'0':'')+m+':'+(x<10?'0':'')+x}
 function ringTone(on){try{if(on){ringCtx=ringCtx||new (window.AudioContext||window.webkitAudioContext)();var go=function(){var o=ringCtx.createOscillator(),g=ringCtx.createGain();o.frequency.value=440;g.gain.value=0.04;o.connect(g);g.connect(ringCtx.destination);o.start();o.stop(ringCtx.currentTime+0.9)};go();ringTm=setInterval(go,1800)}else{clearInterval(ringTm)}}catch(e){}}
 function cstat(t){$('cstat').textContent=t}
@@ -106,15 +110,15 @@ face.className='listen';cstat('Listening...');try{callRec.start()}catch(e){setTi
 async function sendCall(t){window.__ok=false;window.__afterSpeak=listenTurn;$('t').value=t;bump();await _s.call($('s'));if(!window.__ok&&inCall){window.__afterSpeak=null;cstat('No answer. Retrying...');setTimeout(listenTurn,2000)}}
 function startCall(){if(!window.puter){$('err').textContent='Could not load Puter. Check your internet.';return}
 if($('chat').hidden){$('in').click();return}
-inCall=true;muted=false;$('cmute').classList.remove('on');$('call').classList.add('show');$('cname').textContent=TN;$('cface').src=TUT[TK].img;$('ccap').textContent='';
+inCall=true;muted=false;$('cmute').classList.remove('on');$('call').classList.add('show');$('cname').textContent=TN;$('cface').src=TUT[TK].img;$('cen').textContent='';$('ctr').textContent='';
 $('cwrap').className='calling';cstat('Calling...');ringTone(true);callSec=0;
 try{navigator.wakeLock&&navigator.wakeLock.request('screen').then(function(l){wl=l}).catch(function(){})}catch(e){}
 setTimeout(function(){if(!inCall)return;ringTone(false);$('cwrap').className='';cstat('Connected 00:00');callT=setInterval(function(){callSec++;if(!muted||true)$('cstat').dataset.t=fmt(callSec);if(/^Connected|^Listening|^Thinking|^.* is speaking/.test($('cstat').textContent)||true){}tick()},1000);
 var g='Hello! This is '+TN+'. How are you today? What would you like to talk about?';msgs.push({role:'assistant',content:g});add(g,'assistant');cap(TN,g);window.__afterSpeak=listenTurn;say(g,true)},2600)}
 var phase='';function tick(){var el=$('cstat');var base=el.textContent.replace(/\s*·\s*\d\d:\d\d$/,'').replace(/^Connected \d\d:\d\d$/,'Connected');el.textContent=base+' · '+fmt(callSec)}
 function endCall(){inCall=false;clearInterval(callT);ringTone(false);window.__afterSpeak=null;try{callRec&&callRec.abort()}catch(e){}callRec=null;stopAll();setTalk(false);face.className='';try{wl&&wl.release()}catch(e){}$('call').classList.remove('show')}
-$('callbtn').onclick=startCall;$('cend').onclick=endCall;
+$('clang').value=localStorage.getItem('adamSubLang')||'darija';$('clang').onchange=function(){localStorage.setItem('adamSubLang',this.value);var last=msgs.filter(function(m){return m.role==='assistant'}).pop();if(last&&inCall)cap(TN,last.content)};$('callbtn').onclick=startCall;$('cend').onclick=endCall;
 $('cmute').onclick=function(){muted=!muted;this.classList.toggle('on',muted);if(muted){try{callRec&&callRec.abort()}catch(e){}cstat('Muted');face.className=''}else if(!window.__afterSpeak&&face.className!=='talk')listenTurn()};
-$('ccc').onclick=function(){showCap=!showCap;this.classList.toggle('on',showCap);if(!showCap)$('ccap').textContent=''};
+$('ccc').onclick=function(){showCap=!showCap;this.classList.toggle('on',showCap);if(!showCap){$('cen').textContent='';$('ctr').textContent=''}};
 applyTutor();
 </script></body></html>
