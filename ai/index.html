@@ -10,6 +10,17 @@
 @keyframes idle{0%,100%{transform:translateX(-50%) scale(1)}50%{transform:translateX(-50%) scale(1.02)}}
 @keyframes talk{0%,100%{transform:translateX(-50%) scale(1.02)}50%{transform:translateX(-50%) scale(1.07) translateY(-3px)}}
 #mic{position:absolute;right:12px;bottom:12px;z-index:3;width:auto;margin:0;padding:12px 18px;border:0;border-radius:16px;background:#2f9bff;color:#fff;font:700 18px system-ui;box-shadow:0 5px 0 #1b6fc4}#mic.rec{background:#ff5a4a;box-shadow:0 5px 0 #b83428}
+#callbtn{position:absolute;right:12px;bottom:70px;z-index:3;padding:9px 14px;border:0;border-radius:14px;background:#22c55e;color:#fff;font:700 15px system-ui;box-shadow:0 4px 0 #15803d}
+#call{position:fixed;inset:0;z-index:50;background:radial-gradient(ellipse at 50% 30%,#4a74c9 0%,#2c4f9e 40%,#101b40 100%);display:none;flex-direction:column;align-items:center;color:#fff;overflow:hidden}#call.show{display:flex}
+#call .top{margin-top:max(18px,env(safe-area-inset-top));text-align:center}#cname{font-size:22px;font-weight:700}#cstat{font-size:15px;opacity:.85}
+#cwrap{position:relative;flex:1;width:100%;display:flex;align-items:center;justify-content:center;min-height:0}
+#cface{height:100%;max-height:62vh;width:auto;max-width:100%;object-fit:contain;transform-origin:50% 100%;animation:cidle 4s ease-in-out infinite;transition:filter .2s}
+#cface.talk{animation:ctalk .45s ease-in-out infinite;filter:drop-shadow(0 0 26px rgba(200,240,58,.8))}#cface.listen{filter:drop-shadow(0 0 24px rgba(120,200,255,.9))}
+@keyframes cidle{0%,100%{transform:scale(1)}50%{transform:scale(1.02)}}@keyframes ctalk{0%,100%{transform:scale(1.02)}50%{transform:scale(1.07) translateY(-3px)}}
+.ring{position:absolute;left:50%;top:50%;width:140px;height:140px;margin:-70px 0 0 -70px;border-radius:50%;border:3px solid rgba(255,255,255,.7);opacity:0}.calling .ring{animation:ring 1.6s ease-out infinite}.calling .ring:nth-child(2){animation-delay:.5s}.calling .ring:nth-child(3){animation-delay:1s}
+@keyframes ring{0%{transform:scale(.6);opacity:.9}100%{transform:scale(3);opacity:0}}
+#ccap{min-height:54px;max-width:92%;text-align:center;font-size:17px;background:rgba(0,0,20,.5);border-radius:14px;padding:8px 12px;margin:6px 12px}#ccap:empty{visibility:hidden}
+.cbtns{display:flex;gap:22px;margin:10px 0 max(26px,env(safe-area-inset-bottom))}.cb{width:62px;height:62px;border-radius:50%;border:0;background:rgba(255,255,255,.18);color:#fff;font-size:24px;padding:0;margin:0;box-shadow:none}.cb.on{background:#fff;color:#12264a}.cb.end{background:#ef4444}
 #st{position:absolute;left:12px;bottom:14px;z-index:3;color:#e6eeff;font-size:14px;background:rgba(10,20,50,.45);padding:4px 10px;border-radius:999px;max-width:48%}
 main{background:#f3f6fb;border-radius:22px 22px 0 0;margin-top:-18px;position:relative;z-index:4;padding:16px}
 h1{font-size:20px;margin:0 0 6px}p.n{color:#5a6b8c;font-size:14px;margin:6px 0}
@@ -23,13 +34,14 @@ details{margin:10px 0;font-size:14px}select,input[type=range]{width:100%;font:in
 </style></head><body>
 <div class="hero"><div class="chips"><span class="chip">🇺🇸 EN</span><span class="sp"></span><span class="chip">🔥 <span id="stk">0</span></span><span class="chip">⭐ <span id="pts">0</span></span></div>
 <img id="face" src="james.webp?v=8" alt="Adam" width="600" height="667"><div id="st">Adam is ready</div>
-<button id="mic" type="button"><span>🎤</span><span> Talk</span></button></div>
+<button id="callbtn" type="button">📞 Video call</button><button id="mic" type="button"><span>🎤</span><span> Talk</span></button></div>
+<div id="call"><div class="top"><div id="cname">James</div><div id="cstat">Calling...</div></div><div id="cwrap" class="calling"><div class="ring"></div><div class="ring"></div><div class="ring"></div><img id="cface" src="james.webp?v=8" alt="Tutor" width="600" height="600"></div><div id="ccap"></div><div class="cbtns"><button class="cb" id="cmute" type="button" aria-label="Mute microphone">🎤</button><button class="cb on" id="ccc" type="button" aria-label="Subtitles">CC</button><button class="cb end" id="cend" type="button" aria-label="Hang up">📞</button></div></div>
 <main>
 <div id="intro"><label style="font-size:14px">Choose your tutor <select id="tsel"><option value="adam">Adam (cartoon)</option><option value="james">James</option><option value="emma">Emma</option></select></label><h1 id="ttl">Talk with Adam (AI)</h1><p class="n">Tap Talk and speak English. Adam answers like a tutor, corrects your mistakes and asks a question. It is an AI, so it can be wrong. Free test: it runs on Puter, with your own free Puter account and allowance.</p>
 <button class="pri" id="in">Sign in with Puter to start</button></div>
 <div id="chat" hidden><div id="log"></div><textarea id="t" rows="2" placeholder="Or write in English..."></textarea><button class="pri" id="s">Send</button><label style="font-size:14px"><input type="checkbox" id="sp" checked> Tutor speaks the answers</label><p class="n" id="vn"></p>
 <details><summary>Voice settings</summary><label>Choose your tutor<select id="tsel2" onchange="document.getElementById('tsel').value=this.value;document.getElementById('tsel').onchange.call(document.getElementById('tsel'))"><option value="adam">Adam (cartoon)</option><option value="james">James</option><option value="emma">Emma</option></select></label><label>Voice type<select id="vt"><option value="openai">Natural voice (OpenAI Ash, best)</option><option value="polly">Natural voice (Amazon Matthew)</option><option value="phone">Phone voice (free, robotic)</option></select></label><label>Voice (phone only)<select id="vs"></select></label><label>Speed <span id="sv"></span><input type="range" id="sr" min="0.6" max="1.3" step="0.05" value="0.95"></label><button id="tv" class="pri" type="button">Test this voice</button></details></div>
-<p id="vl"></p><p id="err"></p><p class="n" style="text-align:center;font-size:12px">Page version 9</p>
+<p id="vl"></p><p id="err"></p><p class="n" style="text-align:center;font-size:12px">Page version 10</p>
 </main>
 <script src="https://js.puter.com/v2/"></script>
 <script>
@@ -37,7 +49,7 @@ var TUT={adam:{n:"Adam",img:"adam-hero.webp?v=8",o:"ash",p:"Matthew",i:"Speak as
 var SYSX="You are TUTOR, a friendly English tutor for an Arabic and French speaking learner at beginner to intermediate level. Keep every reply under 60 words with simple words. Reply in English. If the learner makes a mistake, give the corrected sentence first, then one short reason. Then ask one short follow-up question.";
 var msgs=[],$=function(i){return document.getElementById(i)};
 var SR=window.SpeechRecognition||window.webkitSpeechRecognition,TTS='speechSynthesis' in window,rec=null;
-var VOICES=[],face=$('face'),st=$('st');
+var VOICES=[],face=$('face'),st=$('st'),cface=$('cface');new MutationObserver(function(){cface.className=face.className}).observe(face,{attributes:true,attributeFilter:['class']});
 function score(v){var n=v.name+' '+v.lang,p=0;if(!/^en/i.test(v.lang))return -1;if(/natural|neural|online/i.test(n))p+=50;if(/google/i.test(n))p+=30;if(/premium|enhanced/i.test(n))p+=25;if(/en[-_]US/i.test(v.lang))p+=10;else if(/en[-_](GB|AU)/i.test(v.lang))p+=6;if(/samantha|aaron|nicky|daniel|karen|alex|zira|david|mark|guy|aria|jenny/i.test(n))p+=8;if(/espeak|compact/i.test(n))p-=30;if(!v.localService)p+=3;return p}
 function loadVoices(){if(!TTS)return;VOICES=speechSynthesis.getVoices().filter(function(v){return score(v)>=0}).sort(function(a,b){return score(b)-score(a)});var sel=$('vs'),saved=localStorage.getItem('adamVoice');sel.innerHTML='';VOICES.forEach(function(v,i){var o=document.createElement('option');o.value=v.name;o.textContent=v.name+' ('+v.lang+')'+(i===0?' - best guess':'');sel.appendChild(o)});if(VOICES.length){sel.value=VOICES.some(function(v){return v.name===saved})?saved:VOICES[0].name}else sel.innerHTML='<option>Default voice</option>'}
 if(TTS){loadVoices();speechSynthesis.onvoiceschanged=loadVoices}
@@ -45,14 +57,16 @@ $('sr').value=localStorage.getItem('adamRate')||0.95;$('sv').textContent=$('sr')
 $('sr').oninput=function(){$('sv').textContent=this.value+'x';localStorage.setItem('adamRate',this.value)};
 $('vs').onchange=function(){localStorage.setItem('adamVoice',this.value);say('Hello, I am '+TN+'. How is my voice?',true)};
 $('tv').onclick=function(){say('Hello, I am '+TN+'. Nice to meet you. Let us practise English together.',true)};
-function setTalk(on){face.className=on?'talk':'';st.textContent=on?TN+' is speaking...':TN+' is ready'}
+function setTalk(on){face.className=on?'talk':'';cface.className=face.className;st.textContent=on?TN+' is speaking...':TN+' is ready'}
 var cur=null,gen=0;
 function stopAll(){gen++;if(cur){try{cur.pause()}catch(e){}cur=null}if(TTS)try{speechSynthesis.cancel()}catch(e){}}
 $('vt').value=localStorage.getItem('adamVT')||'openai';$('vt').onchange=function(){localStorage.setItem('adamVT',this.value);say('Hello, I am '+TN+'. How is my voice?',true)};
 async function natural(t,kind,my){var o=kind==='openai'?{provider:'openai',model:'gpt-4o-mini-tts',voice:TUT[TK].o,instructions:TUT[TK].i}:{provider:'aws-polly',voice:TUT[TK].p,engine:'neural',language:'en-US'};
-var a=await puter.ai.txt2speech(t,o);if(my!==gen)return true;a.playbackRate=parseFloat($('sr').value)||0.95;a.onplay=function(){setTalk(true);$('vl').textContent='Voice played: '+(kind==='openai'?TUT[TK].o+' (OpenAI, natural)':TUT[TK].p+' (Amazon, natural)')};a.onended=a.onerror=a.onpause=function(){setTalk(false)};cur=a;await a.play();return true}
-function phone(t){$('vl').textContent+=' | Voice played: PHONE voice (robotic)';if(!TTS)return;try{var u=new SpeechSynthesisUtterance(t);u.lang='en-US';u.rate=parseFloat($('sr').value)||0.95;var v=VOICES.filter(function(x){return x.name===$('vs').value})[0];if(v){u.voice=v;u.lang=v.lang}u.onstart=function(){setTalk(true)};u.onend=u.onerror=function(){setTalk(false)};speechSynthesis.speak(u)}catch(e){setTalk(false)}}
-async function say(t,force){if(!force&&!$('sp').checked)return;stopAll();var my=gen,k=$('vt').value;
+var a=await puter.ai.txt2speech(t,o);if(my!==gen)return true;a.playbackRate=parseFloat($('sr').value)||0.95;a.onplay=function(){setTalk(true);$('vl').textContent='Voice played: '+(kind==='openai'?TUT[TK].o+' (OpenAI, natural)':TUT[TK].p+' (Amazon, natural)')};a.onended=a.onerror=function(){setTalk(false);speechDone()};a.onpause=function(){setTalk(false)};cur=a;await a.play();return true}
+function phone(t){$('vl').textContent+=' | Voice played: PHONE voice (robotic)';if(!TTS){speechDone();return}try{var u=new SpeechSynthesisUtterance(t);u.lang='en-US';u.rate=parseFloat($('sr').value)||0.95;var v=VOICES.filter(function(x){return x.name===$('vs').value})[0];if(v){u.voice=v;u.lang=v.lang}u.onstart=function(){setTalk(true)};u.onend=u.onerror=function(){setTalk(false);speechDone()};speechSynthesis.speak(u)}catch(e){setTalk(false);speechDone()}}
+function speechDone(){var f=window.__afterSpeak;window.__afterSpeak=null;if(f)setTimeout(f,300)}
+var inCall=false;
+async function say(t,force){if(!force&&!$('sp').checked&&!inCall)return;stopAll();var my=gen,k=$('vt').value;
 if(k==='phone')$('vl').textContent='';else if(!window.puter)$('vl').textContent='Puter not loaded';else if(!puter.auth.isSignedIn())$('vl').textContent='Not signed in to Puter';if(k!=='phone'&&window.puter&&puter.auth.isSignedIn()){$('vl').textContent='';st.textContent=TN+' is preparing his voice...';
 for(var kind of (k==='openai'?['openai','polly']:['polly'])){try{if(await natural(t,kind,my))return}catch(e){if(my!==gen)return;var m=''+((e&&e.error&&e.error.message)||(e&&e.message)||(e&&e.code)||'');try{m=m||JSON.stringify(e)}catch(x){}$('vl').textContent+='Puter voice error ('+kind+'): '+m.slice(0,300)+' | '}}
 st.textContent='Natural voice unavailable (allowance or connection). Using the phone voice.'}
@@ -66,7 +80,7 @@ rec.onresult=function(e){$('t').value=e.results[0][0].transcript;$('s').click()}
 rec.onerror=function(e){$('err').textContent=e.error==='not-allowed'||e.error==='service-not-allowed'?'Microphone is blocked. Allow the microphone for this site in Chrome, or type instead.':e.error==='no-speech'?'I heard nothing. Tap and try again.':'Speech recognition failed ('+e.error+'). You can type instead.'};
 rec.onend=function(){rec=null;$('mic').classList.remove('rec');if(face.className==='listen'){face.className='';st.textContent=TN+' is ready'};$('mic').lastChild.textContent=' Talk'};rec.start()};
 $('s').onclick=async function(){var t=$('t').value.trim();if(!t)return;$('t').value='';msgs.push({role:'user',content:t});add(t,'user');$('s').disabled=true;st.textContent=TN+' is thinking...';$('err').textContent='';
-try{var r=await puter.ai.chat([{role:'system',content:sys()}].concat(msgs.slice(-12)),{model:'gpt-4o-mini'});var a=txt(r).trim();if(!a)throw 0;msgs.push({role:'assistant',content:a});add(a,'assistant');say(a)}catch(e){$('err').textContent='No answer. '+((e&&e.error&&e.error.message)||(e&&e.message)||'Your free Puter allowance may be used up, or the connection dropped.')}$('s').disabled=false};
+try{var r=await puter.ai.chat([{role:'system',content:sys()}].concat(msgs.slice(-12)),{model:'gpt-4o-mini'});var a=txt(r).trim();if(!a)throw 0;msgs.push({role:'assistant',content:a});add(a,'assistant');window.__ok=true;cap(TN,a);say(a)}catch(e){$('err').textContent='No answer. '+((e&&e.error&&e.error.message)||(e&&e.message)||'Your free Puter allowance may be used up, or the connection dropped.')}$('s').disabled=false};
 
 function today(){return new Date().toLocaleDateString('en-CA')}
 function yest(){var d=new Date();d.setDate(d.getDate()-1);return d.toLocaleDateString('en-CA')}
@@ -74,7 +88,33 @@ function chips(){var k=JSON.parse(localStorage.getItem('adamStreak')||'{"c":0,"l
 function bump(){var k=JSON.parse(localStorage.getItem('adamStreak')||'{"c":0,"l":""}');if(k.l!==today()){k.c=(k.l===yest()?k.c:0)+1;k.l=today();localStorage.setItem('adamStreak',JSON.stringify(k))}localStorage.setItem('adamPts',(+localStorage.getItem('adamPts')||0)+1);chips()}
 chips();var _s=$('s').onclick;$('s').onclick=function(){if($('t').value.trim())bump();return _s.apply(this,arguments)};
 
-function applyTutor(){TN=TUT[TK].n;face.src=TUT[TK].img;face.alt=TN;$('tsel').value=TK;if($('tsel2'))$('tsel2').value=TK;if(!$('chat').hidden||true)st.textContent=TN+' is ready';var tt=document.getElementById('ttl');if(tt)tt.textContent='Talk with '+TN+' (AI)'}
+function applyTutor(){TN=TUT[TK].n;face.src=TUT[TK].img;face.alt=TN;$('tsel').value=TK;if($('cname'))$('cname').textContent=TN;$('cface').src=TUT[TK].img;if($('tsel2'))$('tsel2').value=TK;if(!$('chat').hidden||true)st.textContent=TN+' is ready';var tt=document.getElementById('ttl');if(tt)tt.textContent='Talk with '+TN+' (AI)'}
 $('tsel').onchange=function(){TK=this.value;localStorage.setItem('adamTutor',TK);stopAll();applyTutor();msgs=[];$('log').innerHTML='';if(!$('chat').hidden){var g='Hi! I am '+TN+'. Let us practise English. What did you do today?';msgs.push({role:'assistant',content:g});add(g,'assistant');say(g)}};
+
+var callT=0,callSec=0,muted=false,showCap=true,callRec=null,wl=null,ringCtx=null,ringTm=null;
+function cap(who,t){if(inCall){$('ccap').textContent=showCap?(who+': '+t):''}}
+function fmt(n){return (n<10?'0':'')+Math.floor(n/60)+':'+(n%60<10?'0':'')+(n%60)}
+function ringTone(on){try{if(on){ringCtx=ringCtx||new (window.AudioContext||window.webkitAudioContext)();var go=function(){var o=ringCtx.createOscillator(),g=ringCtx.createGain();o.frequency.value=440;g.gain.value=0.04;o.connect(g);g.connect(ringCtx.destination);o.start();o.stop(ringCtx.currentTime+0.9)};go();ringTm=setInterval(go,1800)}else{clearInterval(ringTm)}}catch(e){}}
+function cstat(t){$('cstat').textContent=t}
+function listenTurn(){if(!inCall||muted)return;if(!SR){cstat('No speech recognition here. Type on the chat page instead.');return}
+try{speechSynthesis.cancel()}catch(e){}
+callRec=new SR();callRec.lang='en-US';callRec.interimResults=false;callRec.maxAlternatives=1;var got=false;
+callRec.onresult=function(e){got=true;var t=e.results[0][0].transcript;cap('You',t);cstat('Thinking...');sendCall(t)};
+callRec.onerror=function(e){if(e.error==='not-allowed'||e.error==='service-not-allowed'){cstat('Microphone blocked. Allow it in Chrome.');inCall&&(muted=true,$('cmute').classList.add('on'))}};
+callRec.onend=function(){callRec=null;if(!got&&inCall&&!muted&&!window.__afterSpeak&&face.className!=='talk')setTimeout(listenTurn,400)};
+face.className='listen';cstat('Listening...');try{callRec.start()}catch(e){setTimeout(listenTurn,800)}}
+async function sendCall(t){window.__ok=false;window.__afterSpeak=listenTurn;$('t').value=t;bump();await _s.call($('s'));if(!window.__ok&&inCall){window.__afterSpeak=null;cstat('No answer. Retrying...');setTimeout(listenTurn,2000)}}
+function startCall(){if(!window.puter){$('err').textContent='Could not load Puter. Check your internet.';return}
+if($('chat').hidden){$('in').click();return}
+inCall=true;muted=false;$('cmute').classList.remove('on');$('call').classList.add('show');$('cname').textContent=TN;$('cface').src=TUT[TK].img;$('ccap').textContent='';
+$('cwrap').className='calling';cstat('Calling...');ringTone(true);callSec=0;
+try{navigator.wakeLock&&navigator.wakeLock.request('screen').then(function(l){wl=l}).catch(function(){})}catch(e){}
+setTimeout(function(){if(!inCall)return;ringTone(false);$('cwrap').className='';cstat('Connected 00:00');callT=setInterval(function(){callSec++;if(!muted||true)$('cstat').dataset.t=fmt(callSec);if(/^Connected|^Listening|^Thinking|^.* is speaking/.test($('cstat').textContent)||true){}tick()},1000);
+var g='Hello! This is '+TN+'. How are you today? What would you like to talk about?';msgs.push({role:'assistant',content:g});add(g,'assistant');cap(TN,g);window.__afterSpeak=listenTurn;say(g,true)},2600)}
+var phase='';function tick(){var el=$('cstat');var base=el.textContent.replace(/\s*·\s*\d\d:\d\d$/,'').replace(/^Connected \d\d:\d\d$/,'Connected');el.textContent=base+' · '+fmt(callSec)}
+function endCall(){inCall=false;clearInterval(callT);ringTone(false);window.__afterSpeak=null;try{callRec&&callRec.abort()}catch(e){}callRec=null;stopAll();setTalk(false);face.className='';try{wl&&wl.release()}catch(e){}$('call').classList.remove('show')}
+$('callbtn').onclick=startCall;$('cend').onclick=endCall;
+$('cmute').onclick=function(){muted=!muted;this.classList.toggle('on',muted);if(muted){try{callRec&&callRec.abort()}catch(e){}cstat('Muted');face.className=''}else if(!window.__afterSpeak&&face.className!=='talk')listenTurn()};
+$('ccc').onclick=function(){showCap=!showCap;this.classList.toggle('on',showCap);if(!showCap)$('ccap').textContent=''};
 applyTutor();
 </script></body></html>
