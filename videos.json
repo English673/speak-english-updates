@@ -1,0 +1,11 @@
+{"videos":[
+{"id":"cafe","file":"videos/cafe-adam-lina.mp4","poster":"videos/cafe-adam-lina.jpg","title":"At the cafe: Adam and Lina","lesson":"1-1"},
+{"id":"grocery","file":"videos/grocery.mp4","poster":"videos/grocery.jpg","title":"At the grocery shop","lesson":"1-3"},
+{"id":"restaurant","file":"videos/restaurant.mp4","poster":"videos/restaurant.jpg","title":"At the restaurant","lesson":"2-1"},
+{"id":"office","file":"videos/office-youssef-hind.mp4","poster":"videos/office-youssef-hind.jpg","title":"At the office: Youssef and Ms. Hind","lesson":"2-3"},
+{"id":"breakfast","file":"videos/breakfast-fatima-omar.mp4","poster":"videos/breakfast-fatima-omar.jpg","title":"Breakfast at home: Fatima and Omar"},
+{"id":"doctor","file":"videos/doctor.mp4","poster":"videos/doctor.jpg","title":"At the doctor","lesson":"3-3"},
+{"id":"airport","file":"videos/airport-karim-nadia.mp4","poster":"videos/airport-karim-nadia.jpg","title":"Airport check-in: Karim and Nadia","lesson":"7-1"},
+{"id":"hotel","file":"videos/hotel.mp4","poster":"videos/hotel.jpg","title":"Hotel check-in"},
+{"id":"phone","file":"videos/phone-friends.mp4","poster":"videos/phone-friends.jpg","title":"A phone call between friends"}
+]}
