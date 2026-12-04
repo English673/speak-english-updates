@@ -1,7 +1,498 @@
 {
-  "version": "2.9",
-  "notes": "",
-  "apkUrl": "https://files.instinct.com/n1o0kkzfenss-speak-english-app-for-android",
-  "content": 1,
-  "lessons": []
+ "version": "2.9",
+ "notes": "",
+ "apkUrl": "https://files.instinct.com/n1o0kkzfenss-speak-english-app-for-android",
+ "content": 1,
+ "lessons": [
+  {
+   "id": "7-5",
+   "level": 7,
+   "title": "At the bank",
+   "blurb": "Open an account and ask about a card.",
+   "fr": [
+    "À la banque",
+    "Ouvrir un compte et demander une carte."
+   ],
+   "lines": [
+    {
+     "who": "A",
+     "en": "Good morning. I would like to open a bank account.",
+     "darija": "صباح الخير. بغيت نفتح حساب بنكي.",
+     "ar": "صباح الخير. بغيت نفتح حساب بنكي.",
+     "fr": "Bonjour. Je voudrais ouvrir un compte bancaire."
+    },
+    {
+     "who": "N",
+     "en": "Of course. Do you have your ID card with you?",
+     "darija": "طبعا. واش عندك بطاقة التعريف معاك؟",
+     "ar": "طبعا. واش عندك بطاقة التعريف معاك؟",
+     "fr": "Bien sûr. Avez-vous votre carte d'identité ?"
+    },
+    {
+     "who": "A",
+     "en": "Yes, here it is. Can I also get a debit card?",
+     "darija": "اه، هاهي. واش نقدر ناخد كارط بنكية؟",
+     "ar": "اه، هاهي. واش نقدر ناخد كارط بنكية؟",
+     "fr": "Oui, la voici. Puis-je aussi avoir une carte bancaire ?"
+    },
+    {
+     "who": "N",
+     "en": "Yes. It will be ready in one week.",
+     "darija": "اه. غاتكون واجدة من هنا جمعة.",
+     "ar": "اه. غاتكون واجدة من هنا جمعة.",
+     "fr": "Oui. Elle sera prête dans une semaine."
+    }
+   ],
+   "words": [
+    {
+     "en": "account",
+     "say": "account",
+     "darija": "حساب",
+     "ar": "حساب",
+     "fr": "compte",
+     "ex": [
+      [
+       "I have an account here.",
+       "عندي حساب هنا.",
+       "J'ai un compte ici."
+      ]
+     ]
+    },
+    {
+     "en": "deposit",
+     "say": "deposit",
+     "darija": "إيداع",
+     "ar": "إيداع",
+     "fr": "dépôt",
+     "ex": [
+      [
+       "I want to make a deposit.",
+       "بغيت ندير إيداع.",
+       "Je veux faire un dépôt."
+      ]
+     ]
+    },
+    {
+     "en": "withdraw",
+     "say": "withdraw",
+     "darija": "سحب",
+     "ar": "سحب",
+     "fr": "retirer",
+     "ex": [
+      [
+       "I need to withdraw money.",
+       "خصني نسحب الفلوس.",
+       "Je dois retirer de l'argent."
+      ]
+     ]
+    },
+    {
+     "en": "balance",
+     "say": "balance",
+     "darija": "الرصيد",
+     "ar": "الرصيد",
+     "fr": "solde",
+     "ex": [
+      [
+       "What is my balance?",
+       "شحال فرصيدي؟",
+       "Quel est mon solde ?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "7-6",
+   "level": 7,
+   "title": "Taking a taxi",
+   "blurb": "Tell the driver where to go.",
+   "fr": [
+    "Prendre un taxi",
+    "Dire au chauffeur où aller."
+   ],
+   "lines": [
+    {
+     "who": "A",
+     "en": "Hello. Can you take me to the train station?",
+     "darija": "السلام. واش تقدر توصلني لمحطة القطار؟",
+     "ar": "السلام. واش تقدر توصلني لمحطة القطار؟",
+     "fr": "Bonjour. Pouvez-vous m'emmener à la gare ?"
+    },
+    {
+     "who": "N",
+     "en": "Sure. Get in. It is about ten minutes.",
+     "darija": "مرحبا. طلع. هي تقريبا عشر دقايق.",
+     "ar": "مرحبا. طلع. هي تقريبا عشر دقايق.",
+     "fr": "Bien sûr. Montez. C'est à environ dix minutes."
+    },
+    {
+     "who": "A",
+     "en": "Please use the meter. How much will it cost?",
+     "darija": "عافاك خدم العداد. شحال غادي يكلف؟",
+     "ar": "عافاك خدم العداد. شحال غادي يكلف؟",
+     "fr": "Utilisez le compteur, s'il vous plaît. Combien ça coûte ?"
+    },
+    {
+     "who": "N",
+     "en": "Around forty dirhams. Here we are.",
+     "darija": "تقريبا ربعين درهم. وصلنا.",
+     "ar": "تقريبا ربعين درهم. وصلنا.",
+     "fr": "Environ quarante dirhams. Nous sommes arrivés."
+    }
+   ],
+   "words": [
+    {
+     "en": "station",
+     "say": "station",
+     "darija": "محطة",
+     "ar": "محطة",
+     "fr": "gare",
+     "ex": [
+      [
+       "The station is near.",
+       "المحطة قريبة.",
+       "La gare est proche."
+      ]
+     ]
+    },
+    {
+     "en": "driver",
+     "say": "driver",
+     "darija": "السائق",
+     "ar": "السائق",
+     "fr": "chauffeur",
+     "ex": [
+      [
+       "The driver is kind.",
+       "السائق مزيان.",
+       "Le chauffeur est gentil."
+      ]
+     ]
+    },
+    {
+     "en": "turn left",
+     "say": "turn left",
+     "darija": "دور على اليسار",
+     "ar": "دور على اليسار",
+     "fr": "tourner à gauche",
+     "ex": [
+      [
+       "Turn left at the corner.",
+       "دور على اليسار فالزاوية.",
+       "Tournez à gauche au coin."
+      ]
+     ]
+    },
+    {
+     "en": "stop here",
+     "say": "stop here",
+     "darija": "وقف هنا",
+     "ar": "وقف هنا",
+     "fr": "arrêtez-vous ici",
+     "ex": [
+      [
+       "Please stop here.",
+       "عافاك وقف هنا.",
+       "Arrêtez-vous ici, s'il vous plaît."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "7-7",
+   "level": 7,
+   "title": "Booking a hotel room",
+   "blurb": "Ask for a room and the price.",
+   "fr": [
+    "Réserver une chambre",
+    "Demander une chambre et le prix."
+   ],
+   "lines": [
+    {
+     "who": "A",
+     "en": "Hello. Do you have a room for two nights?",
+     "darija": "السلام. واش عندكم بيت لجوج ليالي؟",
+     "ar": "السلام. واش عندكم بيت لجوج ليالي؟",
+     "fr": "Bonjour. Avez-vous une chambre pour deux nuits ?"
+    },
+    {
+     "who": "N",
+     "en": "Yes. A single or a double room?",
+     "darija": "اه. بيت فردي ولا مزدوج؟",
+     "ar": "اه. بيت فردي ولا مزدوج؟",
+     "fr": "Oui. Une chambre simple ou double ?"
+    },
+    {
+     "who": "A",
+     "en": "A double room, please. Is breakfast included?",
+     "darija": "بيت مزدوج عافاك. واش الفطور داخل؟",
+     "ar": "بيت مزدوج عافاك. واش الفطور داخل؟",
+     "fr": "Une chambre double, s'il vous plaît. Le petit-déjeuner est-il inclus ?"
+    },
+    {
+     "who": "N",
+     "en": "Yes, breakfast is from seven to ten.",
+     "darija": "اه، الفطور من السبعة حتى للعشرة.",
+     "ar": "اه، الفطور من السبعة حتى للعشرة.",
+     "fr": "Oui, le petit-déjeuner est de sept à dix heures."
+    }
+   ],
+   "words": [
+    {
+     "en": "reservation",
+     "say": "reservation",
+     "darija": "حجز",
+     "ar": "حجز",
+     "fr": "réservation",
+     "ex": [
+      [
+       "I have a reservation.",
+       "عندي حجز.",
+       "J'ai une réservation."
+      ]
+     ]
+    },
+    {
+     "en": "key",
+     "say": "key",
+     "darija": "المفتاح",
+     "ar": "المفتاح",
+     "fr": "clé",
+     "ex": [
+      [
+       "Here is your key.",
+       "هاهو المفتاح ديالك.",
+       "Voici votre clé."
+      ]
+     ]
+    },
+    {
+     "en": "check out",
+     "say": "check out",
+     "darija": "الخروج",
+     "ar": "الخروج",
+     "fr": "départ",
+     "ex": [
+      [
+       "Check out is at noon.",
+       "الخروج فالزوال.",
+       "Le départ est à midi."
+      ]
+     ]
+    },
+    {
+     "en": "per night",
+     "say": "per night",
+     "darija": "فالليلة",
+     "ar": "فالليلة",
+     "fr": "par nuit",
+     "ex": [
+      [
+       "It is 500 dirhams per night.",
+       "هي 500 درهم فالليلة.",
+       "C'est 500 dirhams par nuit."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "7-8",
+   "level": 7,
+   "title": "A phone call",
+   "blurb": "Start, ask and end a phone call.",
+   "fr": [
+    "Un appel téléphonique",
+    "Commencer, demander et finir un appel."
+   ],
+   "lines": [
+    {
+     "who": "A",
+     "en": "Hello. Can I speak to Mr. Karim, please?",
+     "darija": "ألو. واش نقدر نهضر مع السي كريم عافاك؟",
+     "ar": "ألو. واش نقدر نهضر مع السي كريم عافاك؟",
+     "fr": "Allô. Puis-je parler à M. Karim, s'il vous plaît ?"
+    },
+    {
+     "who": "N",
+     "en": "He is not here right now. Can I take a message?",
+     "darija": "ماشي هنا دابا. واش نكتب ليه رسالة؟",
+     "ar": "ماشي هنا دابا. واش نكتب ليه رسالة؟",
+     "fr": "Il n'est pas là. Puis-je prendre un message ?"
+    },
+    {
+     "who": "A",
+     "en": "Yes. Please ask him to call me back.",
+     "darija": "اه. عافاك قول ليه يعيط ليا.",
+     "ar": "اه. عافاك قول ليه يعيط ليا.",
+     "fr": "Oui. Dites-lui de me rappeler, s'il vous plaît."
+    },
+    {
+     "who": "N",
+     "en": "No problem. I will tell him. Goodbye.",
+     "darija": "ماشي مشكل. غادي نقول ليه. بسلامة.",
+     "ar": "ماشي مشكل. غادي نقول ليه. بسلامة.",
+     "fr": "Pas de problème. Je lui dirai. Au revoir."
+    }
+   ],
+   "words": [
+    {
+     "en": "message",
+     "say": "message",
+     "darija": "رسالة",
+     "ar": "رسالة",
+     "fr": "message",
+     "ex": [
+      [
+       "I left a message.",
+       "خليت رسالة.",
+       "J'ai laissé un message."
+      ]
+     ]
+    },
+    {
+     "en": "call back",
+     "say": "call back",
+     "darija": "عاود عيط",
+     "ar": "عاود عيط",
+     "fr": "rappeler",
+     "ex": [
+      [
+       "Please call me back.",
+       "عافاك عاود عيط ليا.",
+       "Rappelez-moi, s'il vous plaît."
+      ]
+     ]
+    },
+    {
+     "en": "hold on",
+     "say": "hold on",
+     "darija": "تسنى",
+     "ar": "تسنى",
+     "fr": "patienter",
+     "ex": [
+      [
+       "Hold on a moment.",
+       "تسنى شوية.",
+       "Un instant, s'il vous plaît."
+      ]
+     ]
+    },
+    {
+     "en": "wrong number",
+     "say": "wrong number",
+     "darija": "نمرو غالط",
+     "ar": "نمرو غالط",
+     "fr": "faux numéro",
+     "ex": [
+      [
+       "Sorry, wrong number.",
+       "سمح ليا، نمرو غالط.",
+       "Désolé, faux numéro."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "7-9",
+   "level": 7,
+   "title": "Renting a flat",
+   "blurb": "Ask about rent and rooms.",
+   "fr": [
+    "Louer un appartement",
+    "Poser des questions sur le loyer et les pièces."
+   ],
+   "lines": [
+    {
+     "who": "A",
+     "en": "Hello. I am calling about the flat for rent.",
+     "darija": "السلام. كنعيط على الشقة اللي للكراء.",
+     "ar": "السلام. كنعيط على الشقة اللي للكراء.",
+     "fr": "Bonjour. J'appelle pour l'appartement à louer."
+    },
+    {
+     "who": "N",
+     "en": "Yes. It has two bedrooms and a small balcony.",
+     "darija": "اه. فيها جوج بيوت ومطلة صغيرة.",
+     "ar": "اه. فيها جوج بيوت ومطلة صغيرة.",
+     "fr": "Oui. Il a deux chambres et un petit balcon."
+    },
+    {
+     "who": "A",
+     "en": "How much is the rent? Are bills included?",
+     "darija": "شحال الكرا؟ واش الفواتير داخلين؟",
+     "ar": "شحال الكرا؟ واش الفواتير داخلين؟",
+     "fr": "Combien coûte le loyer ? Les charges sont-elles incluses ?"
+    },
+    {
+     "who": "N",
+     "en": "It is 3000 dirhams. Bills are not included.",
+     "darija": "3000 درهم. الفواتير ماشي داخلين.",
+     "ar": "3000 درهم. الفواتير ماشي داخلين.",
+     "fr": "C'est 3000 dirhams. Les charges ne sont pas incluses."
+    }
+   ],
+   "words": [
+    {
+     "en": "rent",
+     "say": "rent",
+     "darija": "الكراء",
+     "ar": "الكراء",
+     "fr": "loyer",
+     "ex": [
+      [
+       "The rent is high.",
+       "الكراء غالي.",
+       "Le loyer est élevé."
+      ]
+     ]
+    },
+    {
+     "en": "landlord",
+     "say": "landlord",
+     "darija": "مول الدار",
+     "ar": "مول الدار",
+     "fr": "propriétaire",
+     "ex": [
+      [
+       "The landlord is nice.",
+       "مول الدار مزيان.",
+       "Le propriétaire est sympa."
+      ]
+     ]
+    },
+    {
+     "en": "contract",
+     "say": "contract",
+     "darija": "عقد",
+     "ar": "عقد",
+     "fr": "contrat",
+     "ex": [
+      [
+       "I must sign a contract.",
+       "خاصني نوقع عقد.",
+       "Je dois signer un contrat."
+      ]
+     ]
+    },
+    {
+     "en": "furnished",
+     "say": "furnished",
+     "darija": "مفروشة",
+     "ar": "مفروشة",
+     "fr": "meublé",
+     "ex": [
+      [
+       "Is the flat furnished?",
+       "واش الشقة مفروشة؟",
+       "L'appartement est-il meublé ?"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
 }
