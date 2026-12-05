@@ -7,5 +7,10 @@
 {"id":"doctor","file":"videos/doctor.mp4","poster":"videos/doctor.jpg","title":"At the doctor","lesson":"3-3"},
 {"id":"airport","file":"videos/airport-karim-nadia.mp4","poster":"videos/airport-karim-nadia.jpg","title":"Airport check-in: Karim and Nadia","lesson":"7-1"},
 {"id":"hotel","file":"videos/hotel.mp4","poster":"videos/hotel.jpg","title":"Hotel check-in"},
-{"id":"phone","file":"videos/phone-friends.mp4","poster":"videos/phone-friends.jpg","title":"A phone call between friends"}
+{"id":"phone","file":"videos/phone-friends.mp4","poster":"videos/phone-friends.jpg","title":"A phone call between friends"},
+{"id":"interview","file":"videos/interview.mp4","poster":"videos/interview.jpg","title":"Job interview · مقابلة الخدمة","lesson":"5-1"},
+{"id":"taxi","file":"videos/taxi.mp4","poster":"videos/taxi.jpg","title":"Taking a taxi · الطاكسي","lesson":"2-5"},
+{"id":"school","file":"videos/school.mp4","poster":"videos/school.jpg","title":"First day at school · أول نهار فالمدرسة"},
+{"id":"pharmacy","file":"videos/pharmacy.mp4","poster":"videos/pharmacy.jpg","title":"At the pharmacy · فالصيدلية","lesson":"7-4"},
+{"id":"clothes","file":"videos/clothes.mp4","poster":"videos/clothes.jpg","title":"Clothes shop · فحانوت الحوايج","lesson":"7-3"}
 ]}
