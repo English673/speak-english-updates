@@ -1,6 +1,6 @@
 {
-  "version": "3.4",
-  "notes": "Update now button inside the app, videos you can save for offline, new VIP card for English in Real Life.",
+  "version": "3.5",
+  "notes": "Updates now download by themselves. New \"coming soon\" state for English in Real Life.",
   "apkUrl": "https://english673.github.io/speak-english-updates/",
   "content": 1,
   "lessons": [
