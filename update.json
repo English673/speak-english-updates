@@ -1,6 +1,6 @@
 {
-  "version": "3.6",
-  "notes": "New VVIP podcast section (first episodes coming soon).",
+  "version": "3.7",
+  "notes": "The VVIP cover now moves while the episode plays: a soft glow and a sound wave. Pause and it rests.",
   "apkUrl": "https://english673.github.io/speak-english-updates/",
   "content": 1,
   "lessons": [
