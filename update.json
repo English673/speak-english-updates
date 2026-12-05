@@ -1,6 +1,6 @@
 {
-  "version": "3.3",
-  "notes": "New section: الحياة بالإنجليزية (English in Real Life) with 14 dialogue videos.",
+  "version": "3.4",
+  "notes": "Update now button inside the app, videos you can save for offline, new VIP card for English in Real Life.",
   "apkUrl": "https://english673.github.io/speak-english-updates/",
   "content": 1,
   "lessons": [
@@ -494,5 +494,6 @@
         }
       ]
     }
-  ]
+  ],
+  "apkFile": "https://english673.github.io/speak-english-updates/SpeakEnglish.apk"
 }
