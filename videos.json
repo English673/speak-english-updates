@@ -47,6 +47,18 @@
    "file": "videos/series2-8-wedding.mp4",
    "poster": "videos/series2-8-wedding.jpg",
    "title": "Getting dressed for a wedding · اللباس ديال العرس بالإنجليزية"
+  },
+  {
+   "id": "s2-sandwich",
+   "file": "videos/series2-9-sandwich.mp4",
+   "poster": "videos/series2-9-sandwich.jpg",
+   "title": "Ordering a sandwich · طلب ساندويتش بالإنجليزية"
+  },
+  {
+   "id": "s2-butcher",
+   "file": "videos/series2-10-butcher.mp4",
+   "poster": "videos/series2-10-butcher.jpg",
+   "title": "At the butcher · عند الجزار بالإنجليزية"
   }
  ]
 }
