@@ -1,1 +1,52 @@
-{"videos":[]}
+{
+ "videos": [
+  {
+   "id": "s2-bakery",
+   "file": "videos/series2-1-bakery.mp4",
+   "poster": "videos/series2-1-bakery.jpg",
+   "title": "At the bakery · فالفرنان: شراء الخبز بالإنجليزية"
+  },
+  {
+   "id": "s2-fruit",
+   "file": "videos/series2-2-fruit.mp4",
+   "poster": "videos/series2-2-fruit.jpg",
+   "title": "At the fruit stand · عند بائع الفواكه: كيفاش تشري بالإنجليزية"
+  },
+  {
+   "id": "s2-busstop",
+   "file": "videos/series2-3-busstop.mp4",
+   "poster": "videos/series2-3-busstop.jpg",
+   "title": "Asking the time at the bus stop · السؤال على الوقت فمحطة الطوبيس"
+  },
+  {
+   "id": "s2-weather",
+   "file": "videos/series2-4-weather.mp4",
+   "poster": "videos/series2-4-weather.jpg",
+   "title": "Weather · الهضرة على الجو بالإنجليزية"
+  },
+  {
+   "id": "s2-firstclass",
+   "file": "videos/series2-5-firstclass.mp4",
+   "poster": "videos/series2-5-firstclass.jpg",
+   "title": "First English class · أول حصة ديال الإنجليزية: تعارف"
+  },
+  {
+   "id": "s2-family",
+   "file": "videos/series2-6-family.mp4",
+   "poster": "videos/series2-6-family.jpg",
+   "title": "Family · الهضرة على العائلة بالإنجليزية"
+  },
+  {
+   "id": "s2-juice",
+   "file": "videos/series2-7-juice.mp4",
+   "poster": "videos/series2-7-juice.jpg",
+   "title": "Juice and prices · الحساب والأثمنة عند بائع العصير"
+  },
+  {
+   "id": "s2-wedding",
+   "file": "videos/series2-8-wedding.mp4",
+   "poster": "videos/series2-8-wedding.jpg",
+   "title": "Getting dressed for a wedding · اللباس ديال العرس بالإنجليزية"
+  }
+ ]
+}
