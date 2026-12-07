@@ -4,13 +4,71 @@
    "id": "s2-bakery",
    "file": "videos/series2-1-bakery.mp4",
    "poster": "videos/series2-1-bakery.jpg",
-   "title": "At the bakery · فالفرنان: شراء الخبز بالإنجليزية"
+   "title": "At the bakery · فالفرنان: شراء الخبز بالإنجليزية",
+   "quiz": [
+    {
+     "q": "Complete: I want two _____ of bread, please.",
+     "o": [
+      "rolls",
+      "bags",
+      "loaves"
+     ],
+     "a": 2
+    },
+    {
+     "q": "How much is everything?",
+     "o": [
+      "Fifteen dirhams",
+      "Five dirhams",
+      "Twenty dirhams"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Complete: Here is your _____, five dirhams.",
+     "o": [
+      "bread",
+      "change",
+      "bag"
+     ],
+     "a": 1
+    }
+   ]
   },
   {
    "id": "s2-fruit",
    "file": "videos/series2-2-fruit.mp4",
    "poster": "videos/series2-2-fruit.jpg",
-   "title": "At the fruit stand · عند بائع الفواكه: كيفاش تشري بالإنجليزية"
+   "title": "At the fruit stand · عند بائع الفواكه: كيفاش تشري بالإنجليزية",
+   "quiz": [
+    {
+     "q": "Complete: How much are the _____?",
+     "o": [
+      "apples",
+      "oranges",
+      "bananas"
+     ],
+     "a": 1
+    },
+    {
+     "q": "How many kilos of oranges does Yassine ask for?",
+     "o": [
+      "Two",
+      "Ten",
+      "One"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Complete: That is twenty-six dirhams in _____.",
+     "o": [
+      "change",
+      "total",
+      "kilos"
+     ],
+     "a": 1
+    }
+   ]
   },
   {
    "id": "s2-busstop",
@@ -64,49 +122,281 @@
    "id": "s2-fishmarket",
    "file": "videos/series2-11-fishmarket.mp4",
    "poster": "videos/series2-11-fishmarket.jpg",
-   "title": "At the fish market · عند بائع الحوت بالإنجليزية"
+   "title": "At the fish market · عند بائع الحوت بالإنجليزية",
+   "quiz": [
+    {
+     "q": "Complete: How much are the _____?",
+     "o": [
+      "kilos",
+      "shrimp",
+      "sardines"
+     ],
+     "a": 2
+    },
+    {
+     "q": "What does Salma ask Brahim to do with the fish?",
+     "o": [
+      "Clean it and remove the heads",
+      "Cook it",
+      "Cut it in half"
+     ],
+     "a": 0
+    },
+    {
+     "q": "How much is half a kilo of shrimp?",
+     "o": [
+      "Seventy dirhams",
+      "Forty dirhams",
+      "Fifteen dirhams"
+     ],
+     "a": 1
+    }
+   ]
   },
   {
    "id": "s2-bus",
    "file": "videos/series2-12-bus.mp4",
    "poster": "videos/series2-12-bus.jpg",
-   "title": "On the bus · فالطوبيس بالإنجليزية"
+   "title": "On the bus · فالطوبيس بالإنجليزية",
+   "quiz": [
+    {
+     "q": "How much is the ticket?",
+     "o": [
+      "Ten dirhams",
+      "Twenty dirhams",
+      "Four dirhams"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Complete: How _____ is the trip?",
+     "o": [
+      "long",
+      "much",
+      "far away"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Which stop is the market?",
+     "o": [
+      "The first stop",
+      "The third stop",
+      "The last stop"
+     ],
+     "a": 1
+    }
+   ]
   },
   {
    "id": "s2-goodbye",
    "file": "videos/series2-13-goodbye.mp4",
    "poster": "videos/series2-13-goodbye.jpg",
-   "title": "Goodbye at the door · الوداع عند الباب بالإنجليزية"
+   "title": "Goodbye at the door · الوداع عند الباب بالإنجليزية",
+   "quiz": [
+    {
+     "q": "Complete: Thank you for _____ today.",
+     "o": [
+      "going",
+      "coming",
+      "calling"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Complete: Please come _____ next week.",
+     "o": [
+      "early",
+      "late",
+      "again"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Complete: Drive _____. The road is dark.",
+     "o": [
+      "slowly now",
+      "carefully",
+      "quickly"
+     ],
+     "a": 1
+    }
+   ]
   },
   {
    "id": "s2-footballcafe",
    "file": "videos/series2-14-footballcafe.mp4",
    "poster": "videos/series2-14-footballcafe.jpg",
-   "title": "Football at the cafe · الكورة فالقهوة بالإنجليزية"
+   "title": "Football at the cafe · الكورة فالقهوة بالإنجليزية",
+   "quiz": [
+    {
+     "q": "Complete: What a _____! Who is your team?",
+     "o": [
+      "game",
+      "night",
+      "goal"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Who won in the end?",
+     "o": [
+      "Meriem's team, three to two",
+      "Hicham's team, three to two",
+      "Nobody, it was a draw"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Complete: Do not be sad. It is only a _____.",
+     "o": [
+      "game",
+      "dream",
+      "joke"
+     ],
+     "a": 0
+    }
+   ]
   },
   {
    "id": "s2-minttea",
    "file": "videos/series2-15-minttea.mp4",
    "poster": "videos/series2-15-minttea.jpg",
-   "title": "Mint tea at home · أتاي بالنعناع فالدار بالإنجليزية"
+   "title": "Mint tea at home · أتاي بالنعناع فالدار بالإنجليزية",
+   "quiz": [
+    {
+     "q": "Complete: _____ you like some tea?",
+     "o": [
+      "Would",
+      "Are",
+      "Did"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Complete: Here is your glass. Be _____, it is hot.",
+     "o": [
+      "quick",
+      "happy",
+      "careful"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Who made the cookies?",
+     "o": [
+      "Karim",
+      "Fatima's neighbor",
+      "Fatima's mother"
+     ],
+     "a": 2
+    }
+   ]
   },
   {
    "id": "s2-officelunch",
    "file": "videos/series2-16-officelunch.mp4",
    "poster": "videos/series2-16-officelunch.jpg",
-   "title": "Lunch at the office · الغدا فالمكتب بالإنجليزية"
+   "title": "Lunch at the office · الغدا فالمكتب بالإنجليزية",
+   "quiz": [
+    {
+     "q": "What does Nabil want for lunch?",
+     "o": [
+      "Couscous",
+      "Pasta",
+      "Chicken and rice"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Complete: My favorite food is _____.",
+     "o": [
+      "fish",
+      "tagine",
+      "couscous"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Who will pay today?",
+     "o": [
+      "Nabil",
+      "Souad",
+      "They share"
+     ],
+     "a": 0
+    }
+   ]
   },
   {
    "id": "s2-barbershop",
    "file": "videos/series2-17-barbershop.mp4",
    "poster": "videos/series2-17-barbershop.jpg",
-   "title": "At the barbershop · عند الحلاق بالإنجليزية"
+   "title": "At the barbershop · عند الحلاق بالإنجليزية",
+   "quiz": [
+    {
+     "q": "Complete: I need a _____.",
+     "o": [
+      "haircut",
+      "shave",
+      "mirror"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Complete: Is this too _____?",
+     "o": [
+      "short",
+      "dark",
+      "long"
+     ],
+     "a": 0
+    },
+    {
+     "q": "How much does it cost?",
+     "o": [
+      "Thirty dirhams",
+      "Ten dirhams",
+      "Fifty dirhams"
+     ],
+     "a": 0
+    }
+   ]
   },
   {
    "id": "s2-phonecredit",
    "file": "videos/series2-18-phonecredit.mp4",
    "poster": "videos/series2-18-phonecredit.jpg",
-   "title": "Phone credit shop · حانوت الشحن ديال التيليفون بالإنجليزية"
+   "title": "Phone credit shop · حانوت الشحن ديال التيليفون بالإنجليزية",
+   "quiz": [
+    {
+     "q": "Complete: Do you sell phone _____?",
+     "o": [
+      "credit",
+      "number",
+      "line"
+     ],
+     "a": 0
+    },
+    {
+     "q": "How much credit does Hanane need?",
+     "o": [
+      "Ten dirhams",
+      "Twenty dirhams",
+      "Thirty dirhams"
+     ],
+     "a": 1
+    },
+    {
+     "q": "How much is the internet package for one day?",
+     "o": [
+      "Five dirhams",
+      "Ten dirhams",
+      "Twenty dirhams"
+     ],
+     "a": 1
+    }
+   ]
   }
  ]
 }
