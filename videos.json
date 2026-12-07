@@ -74,49 +74,281 @@
    "id": "s2-busstop",
    "file": "videos/series2-3-busstop.mp4",
    "poster": "videos/series2-3-busstop.jpg",
-   "title": "Asking the time at the bus stop · السؤال على الوقت فمحطة الطوبيس"
+   "title": "Asking the time at the bus stop · السؤال على الوقت فمحطة الطوبيس",
+   "quiz": [
+    {
+     "q": "What time is it?",
+     "o": [
+      "Nine o'clock",
+      "Seven o'clock",
+      "Eight thirty"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Complete: I am going to the city _____.",
+     "o": [
+      "station",
+      "center",
+      "market"
+     ],
+     "a": 1
+    },
+    {
+     "q": "How many dirhams does Sami have for the ticket?",
+     "o": [
+      "Ten",
+      "Five",
+      "Two"
+     ],
+     "a": 2
+    }
+   ]
   },
   {
    "id": "s2-weather",
    "file": "videos/series2-4-weather.mp4",
    "poster": "videos/series2-4-weather.jpg",
-   "title": "Weather · الهضرة على الجو بالإنجليزية"
+   "title": "Weather · الهضرة على الجو بالإنجليزية",
+   "quiz": [
+    {
+     "q": "Complete: Yes, the sun is _____.",
+     "o": [
+      "raining",
+      "shining",
+      "going"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What does Ilyas like?",
+     "o": [
+      "Winter",
+      "Spring",
+      "Autumn"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Complete: I hope not! I forgot my _____.",
+     "o": [
+      "phone",
+      "umbrella",
+      "jacket"
+     ],
+     "a": 1
+    }
+   ]
   },
   {
    "id": "s2-firstclass",
    "file": "videos/series2-5-firstclass.mp4",
    "poster": "videos/series2-5-firstclass.jpg",
-   "title": "First English class · أول حصة ديال الإنجليزية: تعارف"
+   "title": "First English class · أول حصة ديال الإنجليزية: تعارف",
+   "quiz": [
+    {
+     "q": "Complete: Hello! Is this seat _____?",
+     "o": [
+      "new",
+      "big",
+      "free"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Complete: I am a little _____.",
+     "o": [
+      "nervous",
+      "angry",
+      "tired"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Why does Hamid want to learn English?",
+     "o": [
+      "For a trip",
+      "For his work",
+      "For school"
+     ],
+     "a": 1
+    }
+   ]
   },
   {
    "id": "s2-family",
    "file": "videos/series2-6-family.mp4",
    "poster": "videos/series2-6-family.jpg",
-   "title": "Family · الهضرة على العائلة بالإنجليزية"
+   "title": "Family · الهضرة على العائلة بالإنجليزية",
+   "quiz": [
+    {
+     "q": "How many brothers does Aziz have?",
+     "o": [
+      "One",
+      "Two",
+      "Three"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is Aziz's mother?",
+     "o": [
+      "A teacher",
+      "A nurse",
+      "A driver"
+     ],
+     "a": 1
+    },
+    {
+     "q": "When do they visit the grandparents?",
+     "o": [
+      "Every Sunday",
+      "Every day",
+      "Every Friday"
+     ],
+     "a": 2
+    }
+   ]
   },
   {
    "id": "s2-juice",
    "file": "videos/series2-7-juice.mp4",
    "poster": "videos/series2-7-juice.jpg",
-   "title": "Juice and prices · الحساب والأثمنة عند بائع العصير"
+   "title": "Juice and prices · الحساب والأثمنة عند بائع العصير",
+   "quiz": [
+    {
+     "q": "How much is one orange juice?",
+     "o": [
+      "Three dirhams",
+      "Ten dirhams",
+      "Five dirhams"
+     ],
+     "a": 2
+    },
+    {
+     "q": "How much is a bottle of water?",
+     "o": [
+      "Five dirhams",
+      "Three dirhams",
+      "Eight dirhams"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Complete: Five plus three is _____ dirhams.",
+     "o": [
+      "eight",
+      "ten",
+      "seven"
+     ],
+     "a": 0
+    }
+   ]
   },
   {
    "id": "s2-wedding",
    "file": "videos/series2-8-wedding.mp4",
    "poster": "videos/series2-8-wedding.jpg",
-   "title": "Getting dressed for a wedding · اللباس ديال العرس بالإنجليزية"
+   "title": "Getting dressed for a wedding · اللباس ديال العرس بالإنجليزية",
+   "quiz": [
+    {
+     "q": "What does Wassim wear? A white shirt and _____ trousers.",
+     "o": [
+      "short",
+      "dark",
+      "blue"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Where is the white shirt?",
+     "o": [
+      "On the table",
+      "In the closet",
+      "In the car"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What time must they leave?",
+     "o": [
+      "At seven",
+      "At eight",
+      "At six"
+     ],
+     "a": 0
+    }
+   ]
   },
   {
    "id": "s2-sandwich",
    "file": "videos/series2-9-sandwich.mp4",
    "poster": "videos/series2-9-sandwich.jpg",
-   "title": "Ordering a sandwich · طلب ساندويتش بالإنجليزية"
+   "title": "Ordering a sandwich · طلب ساندويتش بالإنجليزية",
+   "quiz": [
+    {
+     "q": "What sandwich does Hiba want?",
+     "o": [
+      "Fish",
+      "Chicken",
+      "Beef"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Complete: With cheese, please. And no _____.",
+     "o": [
+      "fries",
+      "onions",
+      "juice"
+     ],
+     "a": 1
+    },
+    {
+     "q": "How much is it in total?",
+     "o": [
+      "Twenty-five dirhams",
+      "Fifty dirhams",
+      "Five dirhams"
+     ],
+     "a": 0
+    }
+   ]
   },
   {
    "id": "s2-butcher",
    "file": "videos/series2-10-butcher.mp4",
    "poster": "videos/series2-10-butcher.jpg",
-   "title": "At the butcher · عند الجزار بالإنجليزية"
+   "title": "At the butcher · عند الجزار بالإنجليزية",
+   "quiz": [
+    {
+     "q": "What does Wissam need?",
+     "o": [
+      "One kilo of chicken",
+      "One kilo of beef",
+      "Two kilos of beef"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Complete: This piece is perfect for a _____.",
+     "o": [
+      "tagine",
+      "soup",
+      "salad"
+     ],
+     "a": 0
+    },
+    {
+     "q": "How much is the total?",
+     "o": [
+      "Thirty dirhams",
+      "One hundred and twenty dirhams",
+      "Ninety dirhams"
+     ],
+     "a": 1
+    }
+   ]
   },
   {
    "id": "s2-fishmarket",
