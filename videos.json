@@ -59,6 +59,18 @@
    "file": "videos/series2-10-butcher.mp4",
    "poster": "videos/series2-10-butcher.jpg",
    "title": "At the butcher · عند الجزار بالإنجليزية"
+  },
+  {
+   "id": "s2-fishmarket",
+   "file": "videos/series2-11-fishmarket.mp4",
+   "poster": "videos/series2-11-fishmarket.jpg",
+   "title": "At the fish market · عند بائع الحوت بالإنجليزية"
+  },
+  {
+   "id": "s2-bus",
+   "file": "videos/series2-12-bus.mp4",
+   "poster": "videos/series2-12-bus.jpg",
+   "title": "On the bus · فالطوبيس بالإنجليزية"
   }
  ]
 }
