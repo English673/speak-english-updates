@@ -71,6 +71,18 @@
    "file": "videos/series2-12-bus.mp4",
    "poster": "videos/series2-12-bus.jpg",
    "title": "On the bus · فالطوبيس بالإنجليزية"
+  },
+  {
+   "id": "s2-goodbye",
+   "file": "videos/series2-13-goodbye.mp4",
+   "poster": "videos/series2-13-goodbye.jpg",
+   "title": "Goodbye at the door · الوداع عند الباب بالإنجليزية"
+  },
+  {
+   "id": "s2-footballcafe",
+   "file": "videos/series2-14-footballcafe.mp4",
+   "poster": "videos/series2-14-footballcafe.jpg",
+   "title": "Football at the cafe · الكورة فالقهوة بالإنجليزية"
   }
  ]
 }
