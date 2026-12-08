@@ -629,6 +629,41 @@
      "a": 1
     }
    ]
+  },
+  {
+   "id": "s2-school",
+   "file": "videos/series2-19-school.mp4",
+   "poster": "videos/series2-19-school.jpg",
+   "title": "School subjects · المواد الدراسية بالإنجليزية",
+   "quiz": [
+    {
+     "q": "Which subject does Walid love?",
+     "o": [
+      "Math",
+      "English",
+      "Science"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Complete: I do not like math. It is _____ for me.",
+     "o": [
+      "easy",
+      "fun",
+      "hard"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Where will they meet tomorrow after school?",
+     "o": [
+      "At the library",
+      "At home",
+      "At the park"
+     ],
+     "a": 0
+    }
+   ]
   }
  ]
 }
