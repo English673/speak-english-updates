@@ -664,6 +664,41 @@
      "a": 0
     }
    ]
+  },
+  {
+   "id": "s2-cooking",
+   "file": "videos/series2-20-cooking.mp4",
+   "poster": "videos/series2-20-cooking.jpg",
+   "title": "Cooking lunch · الطبخ مع ماما بالإنجليزية",
+   "quiz": [
+    {
+     "q": "What are they cooking?",
+     "o": [
+      "Fish couscous",
+      "Chicken tagine",
+      "Lentil soup"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Complete: We need onions, tomatoes and _____.",
+     "o": [
+      "potatoes",
+      "carrots",
+      "rice"
+     ],
+     "a": 0
+    },
+    {
+     "q": "How long must they wait?",
+     "o": [
+      "Ten minutes",
+      "One hour",
+      "Two hours"
+     ],
+     "a": 1
+    }
+   ]
   }
  ]
 }
