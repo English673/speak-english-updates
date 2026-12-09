@@ -1,6 +1,6 @@
 {
-  "version": "3.11",
-  "notes": "Fix: Listen buttons now always play sound, and you can skip a listening question.",
+  "version": "3.12",
+  "notes": "Lessons now unlock in order. 4 new extra lessons.",
   "apkUrl": "https://english673.github.io/speak-english-updates/",
   "content": 1,
   "lessons": [
