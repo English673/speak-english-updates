@@ -1,5 +1,5 @@
-const V="sef-pwa-v15";
-const SHELL=["./","index.html","manifest.webmanifest","apple-touch-icon.png","icon-192.png","icon-512.png","assets/index-D9dpSetv.js","assets/style-Dx0n2Gqh.css"];
+const V="sef-pwa-v16";
+const SHELL=["./","index.html","manifest.webmanifest","apple-touch-icon.png","icon-192.png","icon-512.png","assets/index-BOrM5yEH.js","assets/style-C5YlKXN5.css"];
 self.addEventListener("install",e=>{e.waitUntil(caches.open(V).then(c=>c.addAll(SHELL)).then(()=>self.skipWaiting()))});
 self.addEventListener("activate",e=>{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==V).map(x=>caches.delete(x)))).then(()=>self.clients.claim()))});
 self.addEventListener("fetch",e=>{
