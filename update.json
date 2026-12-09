@@ -1,6 +1,6 @@
 {
-  "version": "3.10",
-  "notes": "New: practise one word in many sentences, lessons by topic.",
+  "version": "3.11",
+  "notes": "Fix: Listen buttons now always play sound, and you can skip a listening question.",
   "apkUrl": "https://english673.github.io/speak-english-updates/",
   "content": 1,
   "lessons": [
