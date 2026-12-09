@@ -1,6 +1,6 @@
 {
-  "version": "3.19",
-  "notes": "New: Restore your progress and a backup code in Settings.",
+  "version": "3.20",
+  "notes": "Settings now has Restore your progress and a backup code. Your progress is never touched by updates.",
   "apkUrl": "https://english673.github.io/speak-english-updates/",
   "content": 1,
   "lessons": [
