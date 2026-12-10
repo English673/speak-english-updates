@@ -52,6 +52,112 @@
      "a": 0
     }
    ]
+  },
+  {
+   "id": "ma-hammam",
+   "file": "videos/morocco-32-hammam.mp4",
+   "poster": "videos/morocco-32-hammam.jpg",
+   "title": "At the Hammam · فالحمام",
+   "quiz": [
+    {
+     "q": "What do you use to scrub your skin?",
+     "o": [
+      "A kessa glove",
+      "A towel",
+      "Argan oil"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What should Nadia bring?",
+     "o": [
+      "A towel and sandals",
+      "Black soap",
+      "A key"
+     ],
+     "a": 0
+    },
+    {
+     "q": "How long does the hammam take?",
+     "o": [
+      "About one hour",
+      "Thirty minutes",
+      "Three hours"
+     ],
+     "a": 0
+    },
+    {
+     "q": "How much is the hammam with the scrub?",
+     "o": [
+      "100 dirhams",
+      "150 dirhams",
+      "200 dirhams"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What does the staff say about the water?",
+     "o": [
+      "It is cold.",
+      "It is warm.",
+      "It is boiling."
+     ],
+     "a": 1
+    }
+   ]
+  },
+  {
+   "id": "ma-harira",
+   "file": "videos/morocco-33-harira.mp4",
+   "poster": "videos/morocco-33-harira.jpg",
+   "title": "Harira and Sfenj at Night · حريرة وسفنج فالليل",
+   "quiz": [
+    {
+     "q": "What does Reda order first?",
+     "o": [
+      "A bowl of harira",
+      "Two sfenj",
+      "Tea"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What is sfenj?",
+     "o": [
+      "A soup",
+      "A Moroccan doughnut",
+      "A salad"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What does Reda put on the sfenj?",
+     "o": [
+      "Honey",
+      "Sugar",
+      "Chocolate"
+     ],
+     "a": 1
+    },
+    {
+     "q": "How much is everything?",
+     "o": [
+      "10 dirhams",
+      "16 dirhams",
+      "20 dirhams"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which one is NOT in the harira?",
+     "o": [
+      "Lentils",
+      "Chickpeas",
+      "Rice"
+     ],
+     "a": 2
+    }
+   ]
   }
  ]
 }
