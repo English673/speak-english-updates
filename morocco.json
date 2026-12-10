@@ -1,1 +1,57 @@
-{"videos":[]}
+{
+ "videos": [
+  {
+   "id": "ma-sahara",
+   "file": "videos/morocco-31-sahara.mp4",
+   "poster": "videos/morocco-31-sahara.jpg",
+   "title": "Book a Sahara Trip · حجز رحلة للصحراء",
+   "quiz": [
+    {
+     "q": "Where does the tour go?",
+     "o": [
+      "Marrakech to Merzouga",
+      "Fes to Rabat",
+      "Agadir to Tangier"
+     ],
+     "a": 0
+    },
+    {
+     "q": "How long is the tour?",
+     "o": [
+      "One day",
+      "Three days",
+      "Two weeks"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is NOT mentioned as included?",
+     "o": [
+      "The guide",
+      "Dinner and breakfast",
+      "Plane tickets"
+     ],
+     "a": 2
+    },
+    {
+     "q": "What is the total price for two people?",
+     "o": [
+      "1,500 dirhams",
+      "2,800 dirhams",
+      "3,000 dirhams"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What time does the tour leave?",
+     "o": [
+      "At eight in the morning",
+      "At noon",
+      "At night"
+     ],
+     "a": 0
+    }
+   ]
+  }
+ ]
+}
