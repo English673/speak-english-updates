@@ -2,7 +2,7 @@
  "videos": [
   {
    "id": "ma-sahara",
-   "file": "videos/morocco-31-sahara-v3.mp4",
+   "file": "videos/morocco-31-sahara-v4.mp4",
    "poster": "videos/morocco-31-sahara-v3.jpg",
    "title": "Book a Sahara Trip · حجز رحلة للصحراء",
    "quiz": [
@@ -55,7 +55,7 @@
   },
   {
    "id": "ma-hammam",
-   "file": "videos/morocco-32-hammam-v2.mp4",
+   "file": "videos/morocco-32-hammam-v3.mp4",
    "poster": "videos/morocco-32-hammam-v2.jpg",
    "title": "At the Hammam · فالحمام",
    "quiz": [
@@ -108,7 +108,7 @@
   },
   {
    "id": "ma-harira",
-   "file": "videos/morocco-33-harira-v2.mp4",
+   "file": "videos/morocco-33-harira-v3.mp4",
    "poster": "videos/morocco-33-harira-v2.jpg",
    "title": "Harira and Sfenj at Night · حريرة وسفنج فالليل",
    "quiz": [
