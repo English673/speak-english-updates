@@ -13,13 +13,16 @@
 <script>
 (function(){
 var btn=document.getElementById('dlbtn'),out=document.getElementById('dl');
-function show(n){if(typeof n!=='number'||!isFinite(n))return;out.textContent=n.toLocaleString('en-US')+(n===1?' download':' downloads')+' so far';out.style.display='block';}
-var KEY='sef_dl_count_v1';
-try{var c=JSON.parse(localStorage.getItem(KEY)||'null');if(c&&Date.now()-c.t<600000)show(c.n);}catch(e){}
-fetch('https://api.github.com/repos/English673/speak-english-updates/releases?per_page=100',{headers:{Accept:'application/vnd.github+json'}})
-.then(function(r){return r.ok?r.json():null;})
-.then(function(rel){if(!rel||!rel.length)return;var n=0,best=null;rel.forEach(function(x){(x.assets||[]).forEach(function(a){if(/\.apk$/i.test(a.name)){n+=a.download_count||0;if(!best)best=a;}});});if(best&&best.browser_download_url){btn.href=best.browser_download_url;}show(n);try{localStorage.setItem(KEY,JSON.stringify({n:n,t:Date.now()}));}catch(e){}})
-.catch(function(){});
+var BASE=5, NS='amine-sef', K='dlv1', SEEN='sef_dl_seen_v1';
+function show(n){if(typeof n!=='number'||!isFinite(n)||n<0)return;out.textContent=n.toLocaleString('en-US')+(n===1?' download':' downloads')+' so far';out.style.display='block';}
+function fromCounter(){return fetch('https://abacus.jasoncameron.dev/get/'+NS+'/'+K,{cache:'no-store'}).then(function(r){return r.ok?r.json():null;}).then(function(d){return (d&&typeof d.value==='number')?BASE+d.value:null;});}
+function fromGitHub(){return fetch('https://api.github.com/repos/English673/speak-english-updates/releases?per_page=100',{headers:{Accept:'application/vnd.github+json'}}).then(function(r){return r.ok?r.json():null;}).then(function(rel){if(!rel)return null;var n=0;rel.forEach(function(x){(x.assets||[]).forEach(function(a){if(/\.apk$/i.test(a.name))n+=a.download_count||0;});});return n;});}
+fromCounter().then(function(n){if(n!==null){show(n);return null;}return fromGitHub().then(show);}).catch(function(){fromGitHub().then(show);});
+btn.addEventListener('click',function(){
+  var today=new Date().toISOString().slice(0,10);
+  try{if(localStorage.getItem(SEEN)===today)return;localStorage.setItem(SEEN,today);}catch(e){}
+  fetch('https://abacus.jasoncameron.dev/hit/'+NS+'/'+K,{cache:'no-store',keepalive:true}).then(function(r){return r.ok?r.json():null;}).then(function(d){if(d&&typeof d.value==='number')show(BASE+d.value);}).catch(function(){});
+});
 })();
 </script>
 </body></html>
