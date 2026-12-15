@@ -158,6 +158,271 @@
      "a": 2
     }
    ]
+  },
+  {
+   "id": "ma-souk",
+   "file": "videos/morocco-34-souk.mp4",
+   "poster": "videos/morocco-34-souk.jpg",
+   "title": "At the Spice Souk · فسوق العطارين",
+   "quiz": [
+    {
+     "q": "Complete: I need cumin and _____.",
+     "o": [
+      "paprika",
+      "sugar",
+      "salt"
+     ],
+     "a": 0
+    },
+    {
+     "q": "How much does Omar ask for?",
+     "o": [
+      "One kilo",
+      "Two hundred grams of each",
+      "Half a kilo"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which spice is strong?",
+     "o": [
+      "The first one",
+      "Neither",
+      "The second one"
+     ],
+     "a": 2
+    },
+    {
+     "q": "What does Hanane suggest for the tagine?",
+     "o": [
+      "Cinnamon",
+      "Ras el hanout",
+      "Saffron"
+     ],
+     "a": 1
+    },
+    {
+     "q": "How much is the total?",
+     "o": [
+      "Eighty dirhams",
+      "Eighteen dirhams",
+      "One hundred dirhams"
+     ],
+     "a": 0
+    }
+   ]
+  },
+  {
+   "id": "ma-taxi",
+   "file": "videos/morocco-35-taxi.mp4",
+   "poster": "videos/morocco-35-taxi.jpg",
+   "title": "Taking a Petit Taxi · فالطاكسي الصغير",
+   "quiz": [
+    {
+     "q": "Where is Salma going?",
+     "o": [
+      "To the airport",
+      "To the train station",
+      "To the market"
+     ],
+     "a": 1
+    },
+    {
+     "q": "How long does the trip take?",
+     "o": [
+      "About fifteen minutes",
+      "About an hour",
+      "About five minutes"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What does Salma ask the driver to use?",
+     "o": [
+      "The short way",
+      "The meter",
+      "The radio"
+     ],
+     "a": 1
+    },
+    {
+     "q": "When is her train?",
+     "o": [
+      "At eight",
+      "At ten thirty",
+      "At noon"
+     ],
+     "a": 0
+    },
+    {
+     "q": "How much does she pay?",
+     "o": [
+      "Eighteen dirhams",
+      "Eighty dirhams",
+      "Fifteen dirhams"
+     ],
+     "a": 0
+    }
+   ]
+  },
+  {
+   "id": "ma-train",
+   "file": "videos/morocco-36-train.mp4",
+   "poster": "videos/morocco-36-train.jpg",
+   "title": "At the Train Station · فمحطة القطار",
+   "quiz": [
+    {
+     "q": "Where is Yassine going?",
+     "o": [
+      "To Marrakech",
+      "To Casablanca",
+      "To Tangier"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What time does the next train leave?",
+     "o": [
+      "Ten thirty",
+      "Eight",
+      "Eleven"
+     ],
+     "a": 0
+    },
+    {
+     "q": "How long is the trip?",
+     "o": [
+      "About three hours",
+      "About one hour",
+      "About five hours"
+     ],
+     "a": 0
+    },
+    {
+     "q": "How much is the ticket?",
+     "o": [
+      "One hundred dirhams",
+      "One hundred and twenty dirhams",
+      "Eighty dirhams"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which platform does the train leave from?",
+     "o": [
+      "Platform one",
+      "Platform ten",
+      "Platform four"
+     ],
+     "a": 2
+    }
+   ]
+  },
+  {
+   "id": "ma-riad",
+   "file": "videos/morocco-37-riad.mp4",
+   "poster": "videos/morocco-37-riad.jpg",
+   "title": "Checking in at a Riad · فالرياض",
+   "quiz": [
+    {
+     "q": "How many nights is Sara staying?",
+     "o": [
+      "Two nights",
+      "One night",
+      "Three nights"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What time is breakfast?",
+     "o": [
+      "From seven to ten",
+      "From eight to eleven",
+      "From six to nine"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Where is breakfast served?",
+     "o": [
+      "In the room",
+      "On the terrace",
+      "In the kitchen"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What does Hicham give her?",
+     "o": [
+      "A map and a key",
+      "A key and the wifi code",
+      "A menu"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What time is check-out?",
+     "o": [
+      "At ten",
+      "At eleven",
+      "At noon"
+     ],
+     "a": 1
+    }
+   ]
+  },
+  {
+   "id": "ma-argan",
+   "file": "videos/morocco-38-argan.mp4",
+   "poster": "videos/morocco-38-argan.jpg",
+   "title": "At the Argan Shop · فحانوت زيت أركان",
+   "quiz": [
+    {
+     "q": "What is the shop selling?",
+     "o": [
+      "Argan oil",
+      "Olive oil",
+      "Rose water"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Which bottle is for eating?",
+     "o": [
+      "The small one",
+      "The big one on the shelf",
+      "Neither"
+     ],
+     "a": 1
+    },
+    {
+     "q": "How long does a bottle last?",
+     "o": [
+      "About two weeks",
+      "About two months",
+      "About two years"
+     ],
+     "a": 1
+    },
+    {
+     "q": "How many bottles does Hamza take?",
+     "o": [
+      "Two",
+      "One",
+      "Three"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Who will Hamza come back with?",
+     "o": [
+      "His brother",
+      "His sister",
+      "His mother"
+     ],
+     "a": 1
+    }
+   ]
   }
  ]
 }
