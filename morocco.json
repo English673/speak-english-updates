@@ -423,6 +423,430 @@
      "a": 1
     }
    ]
+  },
+  {
+   "id": "ma-pharmacy",
+   "file": "videos/morocco-39-pharmacy.mp4",
+   "poster": "videos/morocco-39-pharmacy.jpg",
+   "title": "At the Pharmacy · فالفارماسيان",
+   "quiz": [
+    {
+     "q": "What does Yassine have?",
+     "o": [
+      "A headache and a sore throat",
+      "A broken arm",
+      "A toothache"
+     ],
+     "a": 0
+    },
+    {
+     "q": "When should he take the tablet?",
+     "o": [
+      "Before food",
+      "After food",
+      "At night only"
+     ],
+     "a": 1
+    },
+    {
+     "q": "How many tablets can he take a day?",
+     "o": [
+      "Two",
+      "Three",
+      "Five"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What else does the pharmacist give him?",
+     "o": [
+      "Lozenges for the throat",
+      "A cream",
+      "Eye drops"
+     ],
+     "a": 0
+    },
+    {
+     "q": "How much is everything?",
+     "o": [
+      "Fifty-eight dirhams",
+      "Eighty-five dirhams",
+      "One hundred dirhams"
+     ],
+     "a": 1
+    }
+   ]
+  },
+  {
+   "id": "ma-cafe",
+   "file": "videos/morocco-40-cafe.mp4",
+   "poster": "videos/morocco-40-cafe.jpg",
+   "title": "Ordering at a Café · فقهوة",
+   "quiz": [
+    {
+     "q": "What does Salma order to drink?",
+     "o": [
+      "A mint tea and a coffee",
+      "Orange juice",
+      "Hot chocolate"
+     ],
+     "a": 0
+    },
+    {
+     "q": "How does she take the coffee?",
+     "o": [
+      "Without milk",
+      "With milk",
+      "With sugar only"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What does she eat?",
+     "o": [
+      "A croissant",
+      "Msemen with honey",
+      "Nothing"
+     ],
+     "a": 1
+    },
+    {
+     "q": "How much does she pay?",
+     "o": [
+      "Twelve dirhams",
+      "Twenty-two dirhams",
+      "Thirty dirhams"
+     ],
+     "a": 1
+    },
+    {
+     "q": "How does she want to pay?",
+     "o": [
+      "By card",
+      "In cash",
+      "With a ticket"
+     ],
+     "a": 0
+    }
+   ]
+  },
+  {
+   "id": "ma-bank",
+   "file": "videos/morocco-41-bank.mp4",
+   "poster": "videos/morocco-41-bank.jpg",
+   "title": "At the Bank Counter · فالبنكة",
+   "quiz": [
+    {
+     "q": "What does Omar want to do?",
+     "o": [
+      "Open a bank account",
+      "Change money",
+      "Get a loan"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Where does he live?",
+     "o": [
+      "In Rabat",
+      "In Casablanca",
+      "In Fes"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which two papers does the clerk ask for?",
+     "o": [
+      "A passport and a photo",
+      "His ID card and a proof of address",
+      "A salary slip and a letter"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Does the basic account cost anything?",
+     "o": [
+      "It is free",
+      "Twenty dirhams a month",
+      "One hundred dirhams a year"
+     ],
+     "a": 0
+    },
+    {
+     "q": "How long does it take?",
+     "o": [
+      "Two days",
+      "Twenty minutes",
+      "One week"
+     ],
+     "a": 1
+    }
+   ]
+  },
+  {
+   "id": "ma-bus",
+   "file": "videos/morocco-42-bus.mp4",
+   "poster": "videos/morocco-42-bus.jpg",
+   "title": "At the Bus Station · فمحطة الطوبيس",
+   "quiz": [
+    {
+     "q": "Where is Hamza going?",
+     "o": [
+      "To Chefchaouen",
+      "To Marrakech",
+      "To Tangier"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What time is the next bus?",
+     "o": [
+      "Eleven thirty",
+      "Nine",
+      "Noon"
+     ],
+     "a": 0
+    },
+    {
+     "q": "How long is the trip?",
+     "o": [
+      "About one hour",
+      "About four hours",
+      "About eight hours"
+     ],
+     "a": 1
+    },
+    {
+     "q": "How much is the ticket?",
+     "o": [
+      "Nineteen dirhams",
+      "Ninety dirhams",
+      "Nine hundred dirhams"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Where does the big bag go?",
+     "o": [
+      "On his seat",
+      "Under the bus",
+      "In the kiosk"
+     ],
+     "a": 1
+    }
+   ]
+  },
+  {
+   "id": "ma-market",
+   "file": "videos/morocco-43-market.mp4",
+   "poster": "videos/morocco-43-market.jpg",
+   "title": "Buying Vegetables at the Market · فسوق الخضرة",
+   "quiz": [
+    {
+     "q": "How much are the tomatoes at first?",
+     "o": [
+      "Ten dirhams a kilo",
+      "Twelve dirhams a kilo",
+      "Twenty dirhams a kilo"
+     ],
+     "a": 1
+    },
+    {
+     "q": "How many kilos of tomatoes does Fatima take?",
+     "o": [
+      "Two",
+      "Half",
+      "Five"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What is fresh from this morning?",
+     "o": [
+      "The peppers",
+      "The mint",
+      "The onions"
+     ],
+     "a": 1
+    },
+    {
+     "q": "How many peppers does she buy?",
+     "o": [
+      "A kilo",
+      "Half a kilo",
+      "Two kilos"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is the total?",
+     "o": [
+      "Twenty-nine dirhams",
+      "Ninety dirhams",
+      "Twelve dirhams"
+     ],
+     "a": 0
+    }
+   ]
+  },
+  {
+   "id": "ma-clothes",
+   "file": "videos/morocco-44-clothes.mp4",
+   "poster": "videos/morocco-44-clothes.jpg",
+   "title": "At the Clothes Shop · فحانوت الحوايج",
+   "quiz": [
+    {
+     "q": "What is Nada looking for?",
+     "o": [
+      "A shirt",
+      "A jacket",
+      "Shoes"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What size does she try first?",
+     "o": [
+      "Medium",
+      "Large",
+      "Small"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Why does she ask for a large?",
+     "o": [
+      "The medium is too tight",
+      "The colour is wrong",
+      "The medium is too big"
+     ],
+     "a": 0
+    },
+    {
+     "q": "How much is the shirt before the discount?",
+     "o": [
+      "Two hundred dirhams",
+      "Two hundred and forty dirhams",
+      "Four hundred dirhams"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is the discount today?",
+     "o": [
+      "Ten percent",
+      "Twenty percent",
+      "Fifty percent"
+     ],
+     "a": 1
+    }
+   ]
+  },
+  {
+   "id": "ma-doctor",
+   "file": "videos/morocco-45-doctor.mp4",
+   "poster": "videos/morocco-45-doctor.jpg",
+   "title": "At the Doctor's Office · عند الطبيب",
+   "quiz": [
+    {
+     "q": "What is Karim's problem?",
+     "o": [
+      "A stomach ache",
+      "A cough",
+      "A back pain"
+     ],
+     "a": 0
+    },
+    {
+     "q": "How long has he had it?",
+     "o": [
+      "Three days",
+      "Three weeks",
+      "Three months"
+     ],
+     "a": 0
+    },
+    {
+     "q": "When does it hurt most?",
+     "o": [
+      "In the morning",
+      "In the evening",
+      "At night"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What should he stop drinking?",
+     "o": [
+      "Milk",
+      "Coffee",
+      "Tea"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Does he need a blood test now?",
+     "o": [
+      "Yes, today",
+      "Not yet",
+      "Yes, next week"
+     ],
+     "a": 1
+    }
+   ]
+  },
+  {
+   "id": "ma-phone",
+   "file": "videos/morocco-46-phone.mp4",
+   "poster": "videos/morocco-46-phone.jpg",
+   "title": "At the Phone Repair Shop · فحانوت التيليفون",
+   "quiz": [
+    {
+     "q": "What happened to the phone?",
+     "o": [
+      "The screen is cracked",
+      "It got wet",
+      "The battery died"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Does the phone still work?",
+     "o": [
+      "No, it is dead",
+      "Yes, but he cannot see anything",
+      "Yes, perfectly"
+     ],
+     "a": 1
+    },
+    {
+     "q": "How long does the repair take?",
+     "o": [
+      "One hour",
+      "One day",
+      "Ten minutes"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What is the final price?",
+     "o": [
+      "Six hundred dirhams",
+      "Five hundred and fifty dirhams",
+      "Fifty dirhams"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Will he lose his photos?",
+     "o": [
+      "Yes, all of them",
+      "No, everything stays on the phone",
+      "Only the new ones"
+     ],
+     "a": 1
+    }
+   ]
   }
  ]
 }
